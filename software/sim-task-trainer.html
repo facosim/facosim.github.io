@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<link rel="stylesheet" href="../css/sim-task-trainer.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<script src="../js/theme.js"></script>
+<title>Sim Task Trainer | FACO</title>
+<meta name="description" content="Sim Task Trainer is a locally run application that adds physics-driven AI wingmen and adaptive threats to simulators such as X-Plane and Prepar3D. In development.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://facosim.com/software/sim-task-trainer">
+<meta property="og:site_name" content="FACO">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sim Task Trainer | FACO">
+<meta property="og:description" content="Sim Task Trainer is a locally run application that adds physics-driven AI wingmen and adaptive threats to simulators such as X-Plane and Prepar3D. In development.">
+<meta property="og:url" content="https://facosim.com/software/sim-task-trainer">
+<meta property="og:image" content="https://facosim.com/img/software/sim-task-trainer.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1025">
+<meta property="og:image:alt" content="Sim Task Trainer logo.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sim Task Trainer | FACO">
+<meta name="twitter:description" content="Sim Task Trainer is a locally run application that adds physics-driven AI wingmen and adaptive threats to simulators such as X-Plane and Prepar3D. In development.">
+<meta name="twitter:image" content="https://facosim.com/img/software/sim-task-trainer.png">
+<meta name="twitter:image:alt" content="Sim Task Trainer logo.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://facosim.com/#organization","name":"FACO Simulations, LLC","alternateName":"FACO","url":"https://facosim.com/","logo":{"@type":"ImageObject","url":"https://facosim.com/img/logo_solid.png","width":1103,"height":300},"email":"contact@facosim.com","slogan":"Creative ideas today for the pilots of tomorrow."},{"@type":"WebSite","@id":"https://facosim.com/#website","url":"https://facosim.com/","name":"FACO","alternateName":"FACO Simulations","inLanguage":"en-US","publisher":{"@id":"https://facosim.com/#organization"}},{"@type":"WebPage","@id":"https://facosim.com/software/sim-task-trainer#webpage","url":"https://facosim.com/software/sim-task-trainer","name":"Sim Task Trainer","description":"Sim Task Trainer is a locally run application that adds physics-driven AI wingmen and adaptive threats to simulators such as X-Plane and Prepar3D. In development.","inLanguage":"en-US","isPartOf":{"@id":"https://facosim.com/#website"},"publisher":{"@id":"https://facosim.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://facosim.com/img/software/sim-task-trainer.png"},"mainEntity":{"@id":"https://facosim.com/software/sim-task-trainer#software"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://facosim.com/"},{"@type":"ListItem","position":2,"name":"Software","item":"https://facosim.com/software"},{"@type":"ListItem","position":3,"name":"Sim Task Trainer","item":"https://facosim.com/software/sim-task-trainer"}]},{"@type":"SoftwareApplication","@id":"https://facosim.com/software/sim-task-trainer#software","name":"Sim Task Trainer","url":"https://facosim.com/software/sim-task-trainer","description":"Sim Task Trainer is a locally run application that adds physics-driven AI wingmen and adaptive threats to simulators such as X-Plane and Prepar3D. In development.","applicationCategory":"Simulation software","image":"https://facosim.com/img/software/sim-task-trainer.png","publisher":{"@id":"https://facosim.com/#organization"},"featureList":["Runs locally and simulates every entity in its own engine before exporting live parameters to the flight simulator","Works with simulators such as Laminar Research X-Plane and Lockheed Martin Prepar3D","Physics-driven AI limited to the same controls as a human operator","Supporting wingmen and adaptive threats","Fixed-wing aircraft, ground vehicles and naval vessels","Hundreds of AI aircraft across regions hundreds of miles wide","Repeatable scenarios for training and evaluation"]}]}</script>
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/dark-mode.css">
+</head>
+<body class="tweak-portfolio-grid-overlay-width-full tweak-portfolio-grid-overlay-height-large tweak-portfolio-grid-overlay-image-aspect-ratio-11-square tweak-portfolio-grid-overlay-show-text-after-hover primary-button-style-solid primary-button-shape-custom secondary-button-style-outline secondary-button-shape-custom header-overlay-alignment-left" tabindex="-1">
+<div id="siteWrapper" class="site-wrapper">
+  <header id="header" class="header" data-section-theme="light-bold" data-header-style="theme" data-first-focusable-element="" tabindex="-1">
+    <svg style="display:none" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="openArrowHead">
+        <path d="M18 7L11 14L4 7" fill="none"></path>
+      </symbol>
+    </svg>
+    <div class="sqs-announcement-bar-dropzone"></div>
+    <div class="header-announcement-bar-wrapper">
+      <a href="#page" class="header-skip-link sqs-button-element--primary">
+        Skip to Content
+      </a>
+      <div class="header-border" data-header-style="theme"></div>
+      <div class="header-dropshadow" data-header-style="theme" data-header-dropshadow="true" style="box-shadow:0px 12px 12px 0px"></div>
+      <div class="header-inner header-mobile-layout-logo-center-nav-left header-layout-nav-center">
+        <div class="header-background"></div>
+        <div class="header-display-desktop">
+          <div class="header-title-nav-wrapper">
+            <div class="header-title" data-animation-role="header-element">
+              <div class="header-title-logo">
+                <a href="../index.html" data-animation-role="header-element">
+                  <img src="../img/logo_solid.png" alt="FACO" style="display:block" fetchpriority="high" loading="eager" decoding="async">
+                </a>
+              </div>
+            </div>
+            <div class="header-nav">
+              <div class="header-nav-wrapper">
+                <nav class="header-nav-list">
+                  <div class="header-nav-item">
+                    <a href="../about.html" data-animation-role="header-element">
+                      About
+                    </a>
+                  </div>
+                  <div class="header-nav-item header-nav-item--folder header-nav-item--active">
+                    <button class="header-nav-folder-title" data-animation-role="header-element" aria-expanded="false" aria-controls="training" aria-current="true">
+                      <span class="header-nav-folder-title-text">
+                        Training
+                      </span>
+                    </button>
+                    <div class="header-nav-folder-content" id="training">
+                      <div class="header-nav-folder-item">
+                        <a href="../hardware.html">
+                          <span class="header-nav-folder-item-content">
+                            Hardware
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item header-nav-folder-item--active">
+                        <a href="../software.html" aria-current="page">
+                          <span class="header-nav-folder-item-content">
+                            Software
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item">
+                        <a href="../learning.html">
+                          <span class="header-nav-folder-item-content">
+                            Learning
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="header-nav-item">
+                    <a href="../links.html" data-animation-role="header-element">
+                      Links
+                    </a>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+          <div class="header-actions header-actions--right">
+            <div class="showOnMobile">
+            </div>
+            <div class="showOnDesktop">
+            </div>
+            <div class="header-actions-action header-actions-action--cta" data-animation-role="header-element">
+              <a class="btn sqs-button-element--secondary" href="../contact.html">
+                Contact
+              </a>
+            </div>
+          </div>
+          <style>.top-bun,
+            .patty,
+            .bottom-bun {
+            height: 1px;
+            }</style>
+          <div class="header-burger" data-animation-role="header-element">
+            <button class="header-burger-btn burger" aria-label="Open menu" aria-expanded="false">
+              <div class="burger-box">
+                <div class="burger-inner header-menu-icon-doubleLineHamburger">
+                  <div class="top-bun"></div>
+                  <div class="patty"></div>
+                  <div class="bottom-bun"></div>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+        <div class="header-display-mobile">
+          <style>.top-bun,
+            .patty,
+            .bottom-bun {
+            height: 1px;
+            }</style>
+          <div class="header-burger" data-animation-role="header-element">
+            <button class="header-burger-btn burger" aria-label="Open menu" aria-expanded="false">
+              <div class="burger-box">
+                <div class="burger-inner header-menu-icon-doubleLineHamburger">
+                  <div class="top-bun"></div>
+                  <div class="patty"></div>
+                  <div class="bottom-bun"></div>
+                </div>
+              </div>
+            </button>
+          </div>
+          <div class="header-title-nav-wrapper">
+            <div class="header-title" data-animation-role="header-element">
+              <div class="header-title-logo">
+                <a href="../index.html" data-animation-role="header-element">
+                  <img src="../img/logo_solid.png" alt="FACO" style="display:block" fetchpriority="high" loading="eager" decoding="async">
+                </a>
+              </div>
+            </div>
+            <div class="header-nav">
+              <div class="header-nav-wrapper">
+                <nav class="header-nav-list">
+                  <div class="header-nav-item">
+                    <a href="../about.html" data-animation-role="header-element">
+                      About
+                    </a>
+                  </div>
+                  <div class="header-nav-item header-nav-item--folder header-nav-item--active">
+                    <button class="header-nav-folder-title" data-animation-role="header-element" aria-expanded="false" aria-controls="training" aria-current="true">
+                      <span class="header-nav-folder-title-text">
+                        Training
+                      </span>
+                    </button>
+                    <div class="header-nav-folder-content" id="training">
+                      <div class="header-nav-folder-item">
+                        <a href="../hardware.html">
+                          <span class="header-nav-folder-item-content">
+                            Hardware
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item header-nav-folder-item--active">
+                        <a href="../software.html" aria-current="page">
+                          <span class="header-nav-folder-item-content">
+                            Software
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item">
+                        <a href="../learning.html">
+                          <span class="header-nav-folder-item-content">
+                            Learning
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="header-nav-item">
+                    <a href="../links.html" data-animation-role="header-element">
+                      Links
+                    </a>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+          <div class="header-actions header-actions--right">
+            <div class="showOnMobile">
+            </div>
+            <div class="showOnDesktop">
+            </div>
+            <div class="header-actions-action header-actions-action--cta" data-animation-role="header-element">
+              <a class="btn sqs-button-element--secondary" href="../contact.html">
+                Contact
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="header-menu" data-section-theme="black">
+      <div class="header-menu-bg"></div>
+      <div class="header-menu-nav">
+        <nav class="header-menu-nav-list">
+          <div data-folder="root" class="header-menu-nav-folder">
+            <div class="header-menu-nav-folder-content">
+              <div>
+                <div class="header-menu-nav-item">
+                  <a href="../about.html">
+                    <div class="header-menu-nav-item-content">
+                      About
+                    </div>
+                  </a>
+                </div>
+                <div class="header-menu-nav-item header-menu-nav-item--active">
+                  <a data-folder-id="training" href="../hardware.html" aria-current="true">
+                    <div class="header-menu-nav-item-content">
+                      <span class="visually-hidden">Folder:</span>
+                      <span class="header-nav-folder-title-text">Training</span>
+                      <span class="header-dropdown-icon header-dropdown-flip" style="margin-left:0.15em;width:1em;height:1em"><svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" stroke-linecap="square" stroke-linejoin="miter" stroke-width="0.5px"><use href="#openArrowHead"></use></svg></span></div>
+                  </a>
+                </div>
+                <div class="header-menu-nav-item">
+                  <a href="../links.html">
+                    <div class="header-menu-nav-item-content">
+                      Links
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="header-menu-cta">
+              <a class="btn sqs-button-element--secondary" href="../contact.html">
+                Contact
+              </a>
+            </div>
+          </div><div data-folder="training" class="header-menu-nav-folder">
+            <div class="header-menu-nav-folder-content">
+              <div class="header-menu-controls header-menu-nav-item">
+                <a class="header-menu-controls-control header-menu-controls-control--active" data-action="back" href="../index.html">
+                  <span class="header-dropdown-icon header-dropdown-flip" style="margin-right:0.15em;width:1em;height:1em"><svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" stroke-linecap="square" stroke-linejoin="miter" stroke-width="0.5px"><use href="#openArrowHead"></use></svg></span><span>Back</span>
+                </a>
+              </div>
+              <div class="header-menu-nav-item">
+                <a href="../hardware.html">
+                  <div class="header-menu-nav-item-content">
+                    Hardware
+                  </div>
+                </a>
+              </div>
+              <div class="header-menu-nav-item header-menu-nav-item--active">
+                <a href="../software.html" aria-current="page">
+                  <div class="header-menu-nav-item-content">
+                    Software
+                  </div>
+                </a>
+              </div>
+              <div class="header-menu-nav-item">
+                <a href="../learning.html">
+                  <div class="header-menu-nav-item-content">
+                    Learning
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="page" role="main">
+    <article class="sections">
+      <section class="page-section full-bleed-section section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle" style="min-height:10vh" data-sqsp-section="fluid-engine">
+        <div class="section-border">
+          <div class="section-background">
+          </div>
+        </div>
+        <div class="content-wrapper" style="padding-top:calc(10vmax / 10);padding-bottom:calc(10vmax / 10)">
+          <div class="content">
+            <div data-fluid-engine="true"><style>.fe-6a88dd8858b3af60ef74055f {
+                --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
+                --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
+                display: grid;
+                position: relative;
+                grid-area: 1/1/-1/-1;
+                grid-template-rows: repeat(19,minmax(24px, auto));
+                grid-template-columns:
+                minmax(var(--grid-gutter), 1fr)
+                repeat(8, minmax(0, var(--cell-max-width)))
+                minmax(var(--grid-gutter), 1fr);
+                row-gap: 11.0px;
+                column-gap: 11.0px;
+                overflow-x: hidden;
+                overflow-x: clip;
+                }
+                @media (min-width: 768px) {
+                .background-width--inset .fe-6a88dd8858b3af60ef74055f {
+                --inset-padding: calc(var(--sqs-site-gutter) * 2);
+                }
+                .fe-6a88dd8858b3af60ef74055f {
+                --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
+                --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
+                --inset-padding: 0vw;
+                --row-height-scaling-factor: 0.0215;
+                --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
+                grid-template-rows: repeat(4,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
+                grid-template-columns:
+                minmax(var(--grid-gutter), 1fr)
+                repeat(24, minmax(0, var(--cell-max-width)))
+                minmax(var(--grid-gutter), 1fr);
+                }
+                }
+                .fe-block-31de12d51dced189ffe3 {
+                grid-area: 3/2/19/10;
+                z-index: 0
+                }
+                .fe-block-31de12d51dced189ffe3 .sqs-block {
+                justify-content: flex-start;
+                }
+                .fe-block-31de12d51dced189ffe3 .sqs-block-alignment-wrapper {
+                align-items: flex-start;
+                }
+                @media (min-width: 768px) {
+                .fe-block-31de12d51dced189ffe3 {
+                grid-area: 3/2/5/20;
+                z-index: 0;
+                }
+                .fe-block-31de12d51dced189ffe3 .sqs-block {
+                justify-content: flex-start;
+                }
+                .fe-block-31de12d51dced189ffe3 .sqs-block-alignment-wrapper {
+                align-items: flex-start;
+                }
+                }</style><div class="fluid-engine fe-6a88dd8858b3af60ef74055f"><div class="fe-block-31de12d51dced189ffe3"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-31de12d51dced189ffe3"><div class="sqs-block-content"><div>
+                        <div class="sqs-html-content"><h4 style="white-space:pre-wrap">What is Sim Task Trainer?</h4></div>
+                        <style>#block-31de12d51dced189ffe3 {
+                          --stroke-style: none;--stroke-thickness: 6px;
+                          }
+                          #block-31de12d51dced189ffe3 .sqs-html-content {
+                          --tweak-text-block-padding: 6% 6% 6% 6%;
+                          --tweak-text-block-padding: initial;
+                          }
+                          .fe-block-31de12d51dced189ffe3 {
+                          mix-blend-mode: var(--tweak-text-block-blend
+                          );
+                          border-radius: var(--tweak-text-block-radius);
+                          }
+                          .fe-block-31de12d51dced189ffe3 {
+                          --tweak-text-block-radius: 0px 0px 0px 0px;
+                          }
+                          .fe-block-31de12d51dced189ffe3 {
+                          --tweak-text-block-blend
+                          : normal;
+                          }
+                          .fe-block-31de12d51dced189ffe3 {
+                          --blur-value: blur(15px);}</style>
+                        <style></style>
+                      </div>
+                    </div></div></div></div></div>
+          </div>
+        </div>
+      </section>
+    </article>
+    <section class="sim-task-trainer-details" aria-labelledby="sim-task-trainer-title">
+      <div class="sim-task-trainer-details__inner">
+        <p class="sim-task-trainer-details__eyebrow">FACO simulations</p>
+        <h1 id="sim-task-trainer-title"><img src="../img/software/icon_sim_task_trainer.png" alt="" style="height:1em;width:1em">Sim Task Trainer</h1>
+        <p><strong>Sim Task Trainer</strong> is the "missing link" that modern simulators need to bridge the gap between realistic training and the limitations of traditional simulation tools. It is an advanced locally executed application that transforms modern flight simulators into highly realistic, dynamic, and repeatable mission environments. Designed to integrate seamlessly with simulators such as Laminar Research X-Plane and Lockheed Martin Prepar3D, Sim Task Trainer delivers intelligent scenario generation and autonomous entity behavior that challenges pilots far beyond traditional scripted training.</p>
+        <p>Unlike conventional AI systems that rely on predefined actions and simple waypoint navigation, Sim Task Trainer operates its own internal simulation engine. This independent simulation models the behavior, intentions, and decision-making of all participating entities before exporting real-time parameters to the connected flight simulator. By separating AI logic from simulator limitations, Sim Task Trainer provides unprecedented control, scalability, and realism while maintaining full visual integration within the simulation environment.</p>
+        <p>At the heart of the platform is a unique physics-driven AI architecture. AI-controlled entities are not permitted to bypass simulation rules through unrealistic behaviors or scripted shortcuts. Instead, they are limited to the same controls available to a human operator, such as flight controls and throttle inputs. Every maneuver, interception, formation adjustment, and mission objective must be accomplished through logical decision-making while remaining constrained by aerodynamic performance, aircraft capabilities, and the laws of physics.</p>
+        <p>This approach creates AI opponents and allies that behave naturally and convincingly. Rather than following predictable scripts, they continuously evaluate their environment, adapt to changing conditions, and execute realistic tactics to achieve mission goals.</p>
+        <h2>Intelligent Multi-Domain Operations</h2>
+        <p>Sim Task Trainer supports a wide range of simulation assets, to include:</p>
+        <ul>
+          <li>Fixed-wing aircraft</li>
+          <li>Ground vehicles</li>
+          <li>Naval vessels</li>
+          <li>Mission-specific support assets</li>
+        </ul>
+        <p>The platform enables coordinated operations across air, land, and sea, creating immersive training environments that reflect real-world operational complexity.</p>
+        <h2>Advanced Training Capabilities</h2>
+        <h3>Supporting Wingman</h3>
+        <p>Train alongside intelligent wingmen capable of maintaining formations, executing tactical maneuvers, responding to threats, and adapting to changing mission requirements. Wingman AI acts as a true mission partner rather than a scripted follower.</p>
+        <h3>Adaptive Threats</h3>
+        <p>Prepare to face realistic adversities which are built to exploit weaknesses. Threat aircraft are capable of aggressive maneuvering, tactical deception, and dynamic engagement strategies designed to challenge even experienced pilots. Every encounter becomes a unique learning opportunity as AI opponents continually work to gain an advantage over unprepared trainees.</p>
+        <h3>Large-Scale Operational Scenarios</h3>
+        <p>Sim Task Trainer excels in creating massive, living operational environments. Hundreds of AI-controlled aircraft can operate simultaneously across regions spanning hundreds of miles. These operations can include:</p>
+        <ul>
+          <li>Combat air patrols</li>
+          <li>Air-to-air refueling</li>
+          <li>Cargo and logistics missions</li>
+          <li>Maritime patrol operations</li>
+          <li>Ground force support</li>
+          <li>Coordinated strike packages</li>
+          <li>Search and rescue operations</li>
+        </ul>
+        <h2>Realistic, Repeatable, and Scalable</h2>
+        <p>Whether training for formation flying, tactical combat, mission planning, or large-scale operational coordination, Sim Task Trainer provides the ability to create repeatable scenarios while preserving realistic AI behavior and dynamic outcomes. Instructors and trainees can evaluate performance under consistent conditions while still experiencing the unpredictability and decision-making challenges found in real-world operations.</p>
+        <p class="sim-task-trainer-details__warning"><strong>Sim Task Trainer is still under development. Get in contact for more details on the future development plans.</strong></p>
+      </div>
+    </section>
+    <section class="item-pagination item-pagination--prev-next" data-collection-type="portfolio-grid-overlay">
+      <a href="air-superiority-fighter.html" class="item-pagination-link item-pagination-link--next">
+        <div>
+          <div class="visually-hidden">Next</div>
+          <div class="item-pagination-prev-next">Next</div>
+          <h2 class="item-pagination-title">Air Superiority Fighter</h2>
+        </div>
+        <div class="item-pagination-icon icon icon--stroke">
+          <svg class="caret-right-icon--small" viewBox="0 0 9 16">
+            <polyline fill="none" stroke-miterlimit="10" points="1.6,1.2 6.5,7.9 1.6,14.7"></polyline>
+          </svg>
+        </div>
+      </a>
+    </section>
+  </main>
+  <footer class="sections" id="footer-sections">
+    <section data-section-theme="black" class="page-section full-bleed-section section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle" data-sqsp-section="fluid-engine">
+      <div class="section-border">
+        <div class="section-background">
+        </div>
+      </div>
+      <div class="content-wrapper" style="padding-top:calc(0vmax / 10);padding-bottom:calc(0vmax / 10)">
+        <div class="content">
+          <div data-fluid-engine="true"><style>.fe-6a88957a2b85da4e7f93d098 {
+              --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 0.0px);
+              --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (8 - 1)) ) / 8 );
+              display: grid;
+              position: relative;
+              grid-area: 1/1/-1/-1;
+              grid-template-rows: repeat(22,minmax(24px, auto));
+              grid-template-columns:
+              minmax(var(--grid-gutter), 1fr)
+              repeat(8, minmax(0, var(--cell-max-width)))
+              minmax(var(--grid-gutter), 1fr);
+              row-gap: 0.0px;
+              column-gap: 0.0px;
+              overflow-x: hidden;
+              overflow-x: clip;
+              }
+              @media (min-width: 768px) {
+              .background-width--inset .fe-6a88957a2b85da4e7f93d098 {
+              --inset-padding: calc(var(--sqs-site-gutter) * 2);
+              }
+              .fe-6a88957a2b85da4e7f93d098 {
+              --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 0.0px);
+              --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (24 - 1)) ) / 24 );
+              --inset-padding: 0vw;
+              --row-height-scaling-factor: 0.0215;
+              --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
+              grid-template-rows: repeat(8,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
+              grid-template-columns:
+              minmax(var(--grid-gutter), 1fr)
+              repeat(24, minmax(0, var(--cell-max-width)))
+              minmax(var(--grid-gutter), 1fr);
+              }
+              }
+              .fe-block-9e5acb73d4e9a1a26168 {
+              grid-area: 2/2/8/10;
+              z-index: 12
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-9e5acb73d4e9a1a26168 {
+              grid-area: 2/8/7/12;
+              z-index: 12;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-3914ee11ae7b21fea447 {
+              grid-area: 9/2/13/10;
+              z-index: 11
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-3914ee11ae7b21fea447 {
+              grid-area: 2/16/5/20;
+              z-index: 11;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 {
+              grid-area: 16/5/17/7;
+              z-index: 13
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              @media (min-width: 768px) {
+              .fe-block-yui_3_17_2_1_1787356823949_8946 {
+              grid-area: 2/12/4/16;
+              z-index: 13;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }
+              .fe-block-cbc0320381f03c693d1e {
+              grid-area: 18/2/22/10;
+              z-index: 12
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-cbc0320381f03c693d1e {
+              grid-area: 5/12/8/16;
+              z-index: 12;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-d93278f9d38813ed58bb {
+              grid-area: 21/2/22/10;
+              z-index: 10
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              @media (min-width: 768px) {
+              .fe-block-d93278f9d38813ed58bb {
+              grid-area: 7/2/8/26;
+              z-index: 10;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }
+              .fe-block-7398f3109dfdcd3827c6 {
+              grid-area: 22/2/23/10;
+              z-index: 8
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-7398f3109dfdcd3827c6 {
+              grid-area: 8/11/9/17;
+              z-index: 8;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }</style><div class="fluid-engine fe-6a88957a2b85da4e7f93d098"><div class="fe-block-9e5acb73d4e9a1a26168"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-9e5acb73d4e9a1a26168"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">Menu</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap"><a href="../index.html">Home</a><br><a href="../hardware.html">Hardware</a><br><a href="../software.html">Software</a><br><a href="../learning.html">Learning</a></p></div>
+                      <style>#block-9e5acb73d4e9a1a26168 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-9e5acb73d4e9a1a26168 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-3914ee11ae7b21fea447"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-3914ee11ae7b21fea447"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">About</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap"><a href="../about.html">Learn More</a><br><a href="../contact.html">Contact</a></p></div>
+                      <style>#block-3914ee11ae7b21fea447 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-3914ee11ae7b21fea447 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-yui_3_17_2_1_1787356823949_8946"><div class="sqs-block sqs-block-image" data-definition-name="website.components.imageFluid" id="block-yui_3_17_2_1_1787356823949_8946"><div class="sqs-block-content">
+                    <div class="image-block-outer-wrapper design-layout-fluid image-position-center">
+                      <div class="fluid-image-animation-wrapper sqs-image sqs-block-alignment-wrapper" data-animation-role="image">
+                        <div class="fluid-image-container sqs-image-content visitor-mode">
+                          <div class="js-content-mode-element-wrapper js-content-mode-element-system_desktop">
+                            <a class="sqs-block-image-link js-content-mode-element" href="../index.html">
+                              <img data-sqsp-image-block-image="" alt="" src="../img/logo_solid.png" width="1103" height="300" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                              <div class="fluidImageOverlay"></div>
+                            </a>
+                          </div>
+                          <div class="js-content-mode-element-wrapper js-content-mode-element-system_mobile">
+                            <a class="sqs-block-image-link js-content-mode-element" href="../index.html">
+                              <img data-sqsp-image-block-image="" alt="" src="../img/logo_solid.png" width="1103" height="300" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                              <div class="fluidImageOverlay"></div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <style>#block-yui_3_17_2_1_1787356823949_8946 {
+                        --image-component-focal-point: 50% 50%;
+                        --image-component-object-fit: contain;
+                        --image-component-overlay-opacity: 0;
+                        --image-component-overlay-blend-mode: normal;
+                        --image-component-native-aspect-ratio: 1103/300;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .fluid-image-container.visitor-mode {
+                        overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-wrapper {
+                        position: relative;
+                        width: 100%;
+                        height: 100%;
+                        display: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_desktop {
+                        display: block;
+                        }@media screen and (max-width: 767px) {
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_desktop {
+                        display: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_mobile {
+                        display: block;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 {
+                        --image-component-object-fit: contain;
+                        --image-component-overlay-opacity: 0;
+                        --image-component-overlay-blend-mode: normal;
+                        --image-component-native-aspect-ratio: 1103/300;
+                        --image-block-overlay-color: hsla(var(--black-hsl), 0.76)
+                        ;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .fluid-image-container.visitor-mode {
+                        overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                        }
+                        }</style>
+                      <style>.fe-block-yui_3_17_2_1_1787356823949_8946 {
+                        --opacity: 100%;
+                        --translate-x: 0px;
+                        --translate-y: 0px;
+                        --rotation: 0deg;
+                        --scale-x: 100%;
+                        --scale-y: 100%;
+                        --skew-x: 0deg;
+                        --skew-y: 0deg;
+                        --origin-x: 50%;
+                        --origin-y: 50%;
+                        --block-transform: none;
+                        opacity: var(--opacity, 1);
+                        transform: var(--block-transform);
+                        transform-origin: var(--origin-x) var(--origin-y);
+                        }</style><style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-cbc0320381f03c693d1e"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-cbc0320381f03c693d1e"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">Get in Touch</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap">contact@facosim.com</p></div>
+                      <style>#block-cbc0320381f03c693d1e {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-cbc0320381f03c693d1e .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-d93278f9d38813ed58bb"><div class="sqs-block sqs-block-horizontalrule" data-definition-name="website.components.horizontalrule"><div class="sqs-block-content">
+                    <div>
+                      <hr>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-7398f3109dfdcd3827c6"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-7398f3109dfdcd3827c6"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap" class="sqsrte-small">©2026 - FACO SIMULATIONS, LLC · <a href="/attribution" style="color:inherit">Credits and licenses</a></p></div>
+                      <style>#block-7398f3109dfdcd3827c6 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-7398f3109dfdcd3827c6 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div></div></div>
+        </div>
+      </div>
+    </section>
+  </footer>
+</div>
+<script src="../js/site.js"></script><script src="../js/navigation-enhancements.js"></script>
+</body></html>

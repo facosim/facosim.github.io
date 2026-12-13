@@ -1,80 +1,1280 @@
 <!doctype html>
-</html>
 <html lang="en-US">
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>FACO sim</title>
-	<link href="css/default.css" rel="stylesheet" type="text/css">
-	<link rel="icon" href="favicon.ico" type="image/x-icon"/>
-	<script src="wod.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<script src="js/theme.js"></script>
+<title>FACO Simulations | Pilot Training Tools</title>
+<meta name="description" content="3D-printable cockpit hardware, flight simulation software and free browser-based learning tools for pilots at every level, from FACO Simulations.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://facosim.com/">
+<meta property="og:site_name" content="FACO">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FACO Simulations | Pilot Training Tools">
+<meta property="og:description" content="3D-printable cockpit hardware, flight simulation software and free browser-based learning tools for pilots at every level, from FACO Simulations.">
+<meta property="og:url" content="https://facosim.com/">
+<meta property="og:image" content="https://facosim.com/img/share-faco.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FACO logo with the tagline Creative ideas today for the pilots of tomorrow.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FACO Simulations | Pilot Training Tools">
+<meta name="twitter:description" content="3D-printable cockpit hardware, flight simulation software and free browser-based learning tools for pilots at every level, from FACO Simulations.">
+<meta name="twitter:image" content="https://facosim.com/img/share-faco.jpg">
+<meta name="twitter:image:alt" content="FACO logo with the tagline Creative ideas today for the pilots of tomorrow.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://facosim.com/#organization","name":"FACO Simulations, LLC","alternateName":"FACO","url":"https://facosim.com/","logo":{"@type":"ImageObject","url":"https://facosim.com/img/logo_solid.png","width":1103,"height":300},"email":"contact@facosim.com","slogan":"Creative ideas today for the pilots of tomorrow."},{"@type":"WebSite","@id":"https://facosim.com/#website","url":"https://facosim.com/","name":"FACO","alternateName":"FACO Simulations","inLanguage":"en-US","publisher":{"@id":"https://facosim.com/#organization"}},{"@type":"WebPage","@id":"https://facosim.com/#webpage","url":"https://facosim.com/","name":"FACO Simulations | Pilot Training Tools","description":"3D-printable cockpit hardware, flight simulation software and free browser-based learning tools for pilots at every level, from FACO Simulations.","inLanguage":"en-US","isPartOf":{"@id":"https://facosim.com/#website"},"publisher":{"@id":"https://facosim.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://facosim.com/img/share-faco.jpg"},"about":{"@id":"https://facosim.com/#organization"}}]}</script>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/dark-mode.css">
 </head>
-	
-<body onload="PopulateWod()">
-
-<div class="container">
-  <header> <a href="index.html">
-	  <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1741.79 460.52"><path d="M1604.9,194.81l-80.51,6.49c-1.57-6-2.87-11.08-4.25-16.15-12.19-44.9-40.49-73.13-86.91-80.87-33.55-5.6-67.55-6.42-101,.77-43.83,9.42-70.49,37.67-81.4,80.32a263,263,0,0,0,0,132.79c11.43,44,39.86,71.37,85.15,79.3,34.48,6,69.35,6,103.61-1.2,46.07-9.66,71.94-40.23,81.89-84.83,3.26-14.65,4-29.85,5.77-44.82.54-4.66.56-9.39.86-15l80.44-8.18c0,7.53.2,14.18,0,20.81-1.16,33-5.48,65.45-17.15,96.59-22.56,60.17-65.33,97.89-127.88,112.23a341.27,341.27,0,0,1-157.15-.88c-63.45-15.21-106.73-54.57-127-116.63-22.32-68.43-22.41-137.79-.42-206.26,20.48-63.76,64.7-103.9,130.26-118.84,52.49-12,105.62-12.69,158,.54,69.73,17.62,111.92,63.65,130.68,132C1600.67,173.16,1602.45,183.58,1604.9,194.81Z" transform="translate(-21.54 -21.27)"/><path d="M347.74,23.4v76.84c-3.77.17-7.18.45-10.6.46q-73.11,0-146.22,0c-15.9,0-31.41,2.16-46.24,7.94-26.86,10.46-41.91,30.85-42.86,58.93-1.52,44.71-.63,89.5-.72,134.25,0,1.11.51,2.23,1.09,4.65,77.45,1.28,154.62-5.42,233.76-9L308.36,363c-68.7,8.6-137.59,14.46-206.68,26.4v90.1H21.55v-9.69q0-144.51,0-289c0-20.85,2.13-41.4,8.4-61.37,14.88-47.39,47.79-75.7,95-88.74a225.45,225.45,0,0,1,59.88-7.84q76.66-.17,153.35,0C341,22.84,343.92,23.16,347.74,23.4Z" transform="translate(-21.54 -21.27)"/><path d="M1116,22.81v77.9h-10.51c-44.57.09-89.17-.6-133.72.56-29.53.78-56.82,9.57-77.82,32-16,17-24.08,38-28,60.45-7.69,43.95-8.15,87.89,4.09,131.19S912,392.41,956.31,398.8a226.85,226.85,0,0,0,31.05,2.11c39.53.24,79.06.09,118.58.09h9.9v78.59a38.06,38.06,0,0,1-4.57.58c-47.55-.05-95.14,1.13-142.63-.57-46.13-1.64-88.95-14.74-124-46.7-27.2-24.78-43.61-56-52.31-91.2C776.78,279,776.45,216,794.33,153.76c20.58-71.6,69-113.61,142.31-126.47A321.75,321.75,0,0,1,987.13,23c39.22-.61,78.46-.19,117.69-.19Z" transform="translate(-21.54 -21.27)"/><path d="M358.27,479.89H271.46c1.61-4.05,2.92-7.57,4.38-11q81.29-192.78,162.6-385.55,4-9.41,7.93-18.81c8.76-20.63,24.3-33.12,46.09-38.11,25.28-5.79,50.51-6.29,75.77.31,21.69,5.66,36.61,19.06,45.21,39.39q39.81,94,79.28,188.24c1,2.39,1.77,4.89,3,8.24l-79.89,5.55-23.28-58.85Q574.06,162.64,555.57,116a104.75,104.75,0,0,0-5.76-12c-4.34-7.84-10.77-12.2-20.15-12.19-9.86,0-17.7,3.58-21.65,12.64-8,18.43-15.68,37.06-23.08,55.76Q423.28,315.9,361.83,471.67C360.75,474.4,359.5,477.06,358.27,479.89Z" transform="translate(-21.54 -21.27)"/><path d="M770.05,268.77c1.53,15.66,2.94,30.06,4.5,46.06L421.68,350.91l23.7-60.21Z" transform="translate(-21.54 -21.27)"/><path d="M1650,202.43c-2.29-12.77-4.3-23.94-6.48-36a77.09,77.09,0,0,1,6.68,4.24c26.84,21.52,57.89,31.77,91.85,34.43,6.2.48,12.36,1.54,18.53,2.39.85.12,1.64.58,2.75,2.37-16.82,3.47-33.5,8.1-50.49,10.2-48.59,6-97.29,11.14-146,16.32-44.56,4.74-89.16,9.14-133.75,13.58-39,3.87-78,7.57-117,11.38-14.77,1.44-29.53,3-44.3,4.45-5.29.51-10.6.81-16.81,1.27V233.51Z" transform="translate(-21.54 -21.27)"/><path d="M787.88,480H699.51c-18.41-46.61-36.76-93-55.58-140.66l81.1-8.31C745.84,380.41,766.6,429.61,787.88,480Z" transform="translate(-21.54 -21.27)"/><path d="M875.72,304.83c-1.38-14.88-2.64-28.53-4-43.33L1152.06,241v36.46Z" transform="translate(-21.54 -21.27)"/></svg>
-	  </a>
-    <nav>
-      <ul>
-        <li><a href="wod.html">"OF THE DAY"</a></li>
-        <li><a href="projects.html">PROJECTS</a></li>
-        <li><a href="contact.html">CONTACT</a></li>
-      </ul>
-    </nav>
-  </header>
-  <div class="wod">
-<div class="thumbnail">
-      <h1 class="stats" id="emerg">Emergency</h1>
-
-      <h4>Emergency Of The Day</h4>
-</div>
-    <div class="thumbnail">
-      <h1 class="stats" id="mishap">Mishap</h1>
-
-      <h4>Accident Of The Day</h4>
-</div>
-    <div class="thumbnail">
-      <h1 class="stats" id="aircraft">Aircraft</h1>
-      <h4>Aircraft Of The Day</h4>
+<body class="tweak-portfolio-grid-overlay-width-full tweak-portfolio-grid-overlay-height-large tweak-portfolio-grid-overlay-image-aspect-ratio-11-square tweak-portfolio-grid-overlay-show-text-after-hover primary-button-style-solid primary-button-shape-custom secondary-button-style-outline secondary-button-shape-custom header-overlay-alignment-left" tabindex="-1">
+<div id="siteWrapper" class="site-wrapper">
+  <header id="header" class="header" data-section-theme="light-bold" data-header-style="theme" data-first-focusable-element="" tabindex="-1">
+    <svg style="display:none" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="openArrowHead">
+        <path d="M18 7L11 14L4 7" fill="none"></path>
+      </symbol>
+    </svg>
+    <div class="sqs-announcement-bar-dropzone"></div>
+    <div class="header-announcement-bar-wrapper">
+      <a href="#page" class="header-skip-link sqs-button-element--primary">
+        Skip to Content
+      </a>
+      <div class="header-border" data-header-style="theme"></div>
+      <div class="header-dropshadow" data-header-style="theme" data-header-dropshadow="true" style="box-shadow:0px 12px 12px 0px"></div>
+      <div class="header-inner header-mobile-layout-logo-center-nav-left header-layout-nav-center">
+        <div class="header-background"></div>
+        <div class="header-display-desktop">
+          <div class="header-title-nav-wrapper">
+            <div class="header-title" data-animation-role="header-element">
+              <div class="header-title-logo">
+                <a href="index.html" data-animation-role="header-element">
+                  <img src="img/logo_solid.png" alt="FACO" style="display:block" fetchpriority="high" loading="eager" decoding="async">
+                </a>
+              </div>
+            </div>
+            <div class="header-nav">
+              <div class="header-nav-wrapper">
+                <nav class="header-nav-list">
+                  <div class="header-nav-item">
+                    <a href="about.html" data-animation-role="header-element">
+                      About
+                    </a>
+                  </div>
+                  <div class="header-nav-item header-nav-item--folder">
+                    <button class="header-nav-folder-title" data-animation-role="header-element" aria-expanded="false" aria-controls="training">
+                      <span class="header-nav-folder-title-text">
+                        Training
+                      </span>
+                    </button>
+                    <div class="header-nav-folder-content" id="training">
+                      <div class="header-nav-folder-item">
+                        <a href="hardware.html">
+                          <span class="header-nav-folder-item-content">
+                            Hardware
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item">
+                        <a href="software.html">
+                          <span class="header-nav-folder-item-content">
+                            Software
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item">
+                        <a href="learning.html">
+                          <span class="header-nav-folder-item-content">
+                            Learning
+                          </span>
+                        </a>
+                        <div class="learning-submenu">
+                          <a href="learning/od.html">Of The Day</a>
+                          <a href="brief/lines.html">Briefing Lines</a>
+                          <a href="brief/instruments.html">Flight Instruments</a>
+                          <a href="brief/e6b.html">Flight Calculator</a>
+                          <a href="learning/kln_trainer/index.html">KLN GPS Trainer</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="header-nav-item">
+                    <a href="links.html" data-animation-role="header-element">
+                      Links
+                    </a>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+          <div class="header-actions header-actions--right">
+            <div class="showOnMobile">
+            </div>
+            <div class="showOnDesktop">
+            </div>
+            <div class="header-actions-action header-actions-action--cta" data-animation-role="header-element">
+              <a class="btn sqs-button-element--secondary" href="contact.html">
+                Contact
+              </a>
+            </div>
+          </div>
+          <style>.top-bun,
+            .patty,
+            .bottom-bun {
+            height: 1px;
+            }</style>
+          <div class="header-burger" data-animation-role="header-element">
+            <button class="header-burger-btn burger" aria-label="Open menu" aria-expanded="false">
+              <div class="burger-box">
+                <div class="burger-inner header-menu-icon-doubleLineHamburger">
+                  <div class="top-bun"></div>
+                  <div class="patty"></div>
+                  <div class="bottom-bun"></div>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+        <div class="header-display-mobile">
+          <style>.top-bun,
+            .patty,
+            .bottom-bun {
+            height: 1px;
+            }</style>
+          <div class="header-burger" data-animation-role="header-element">
+            <button class="header-burger-btn burger" aria-label="Open menu" aria-expanded="false">
+              <div class="burger-box">
+                <div class="burger-inner header-menu-icon-doubleLineHamburger">
+                  <div class="top-bun"></div>
+                  <div class="patty"></div>
+                  <div class="bottom-bun"></div>
+                </div>
+              </div>
+            </button>
+          </div>
+          <div class="header-title-nav-wrapper">
+            <div class="header-title" data-animation-role="header-element">
+              <div class="header-title-logo">
+                <a href="index.html" data-animation-role="header-element">
+                  <img src="img/logo_solid.png" alt="FACO" style="display:block" fetchpriority="high" loading="eager" decoding="async">
+                </a>
+              </div>
+            </div>
+            <div class="header-nav">
+              <div class="header-nav-wrapper">
+                <nav class="header-nav-list">
+                  <div class="header-nav-item">
+                    <a href="about.html" data-animation-role="header-element">
+                      About
+                    </a>
+                  </div>
+                  <div class="header-nav-item header-nav-item--folder">
+                    <button class="header-nav-folder-title" data-animation-role="header-element" aria-expanded="false" aria-controls="training">
+                      <span class="header-nav-folder-title-text">
+                        Training
+                      </span>
+                    </button>
+                    <div class="header-nav-folder-content" id="training">
+                      <div class="header-nav-folder-item">
+                        <a href="hardware.html">
+                          <span class="header-nav-folder-item-content">
+                            Hardware
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item">
+                        <a href="software.html">
+                          <span class="header-nav-folder-item-content">
+                            Software
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item">
+                        <a href="learning.html">
+                          <span class="header-nav-folder-item-content">
+                            Learning
+                          </span>
+                        </a>
+                        <div class="learning-submenu">
+                          <a href="learning/od.html">Of The Day</a>
+                          <a href="brief/lines.html">Briefing Lines</a>
+                          <a href="brief/instruments.html">Flight Instruments</a>
+                          <a href="brief/e6b.html">Flight Calculator</a>
+                          <a href="learning/kln_trainer/index.html">KLN GPS Trainer</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="header-nav-item">
+                    <a href="links.html" data-animation-role="header-element">
+                      Links
+                    </a>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+          <div class="header-actions header-actions--right">
+            <div class="showOnMobile">
+            </div>
+            <div class="showOnDesktop">
+            </div>
+            <div class="header-actions-action header-actions-action--cta" data-animation-role="header-element">
+              <a class="btn sqs-button-element--secondary" href="contact.html">
+                Contact
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="thumbnail"><a href="wod.html">
-    <h1>Click For More...&nbsp;</h1>
-    </a>
-      
-<h4>Updated Each Day!&nbsp;&nbsp;</h4>
-</div>
-</div>
-<section class="banner">
-
-<img class="silo"
-    src="images/f15_silo.svg"
-    alt="transition image"
-    width=100% />
-</section>
-	
-<section class="info">
-	<svg class="logo_center" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1741.79 460.52"><path d="M1604.9,194.81l-80.51,6.49c-1.57-6-2.87-11.08-4.25-16.15-12.19-44.9-40.49-73.13-86.91-80.87-33.55-5.6-67.55-6.42-101,.77-43.83,9.42-70.49,37.67-81.4,80.32a263,263,0,0,0,0,132.79c11.43,44,39.86,71.37,85.15,79.3,34.48,6,69.35,6,103.61-1.2,46.07-9.66,71.94-40.23,81.89-84.83,3.26-14.65,4-29.85,5.77-44.82.54-4.66.56-9.39.86-15l80.44-8.18c0,7.53.2,14.18,0,20.81-1.16,33-5.48,65.45-17.15,96.59-22.56,60.17-65.33,97.89-127.88,112.23a341.27,341.27,0,0,1-157.15-.88c-63.45-15.21-106.73-54.57-127-116.63-22.32-68.43-22.41-137.79-.42-206.26,20.48-63.76,64.7-103.9,130.26-118.84,52.49-12,105.62-12.69,158,.54,69.73,17.62,111.92,63.65,130.68,132C1600.67,173.16,1602.45,183.58,1604.9,194.81Z" transform="translate(-21.54 -21.27)"/><path d="M347.74,23.4v76.84c-3.77.17-7.18.45-10.6.46q-73.11,0-146.22,0c-15.9,0-31.41,2.16-46.24,7.94-26.86,10.46-41.91,30.85-42.86,58.93-1.52,44.71-.63,89.5-.72,134.25,0,1.11.51,2.23,1.09,4.65,77.45,1.28,154.62-5.42,233.76-9L308.36,363c-68.7,8.6-137.59,14.46-206.68,26.4v90.1H21.55v-9.69q0-144.51,0-289c0-20.85,2.13-41.4,8.4-61.37,14.88-47.39,47.79-75.7,95-88.74a225.45,225.45,0,0,1,59.88-7.84q76.66-.17,153.35,0C341,22.84,343.92,23.16,347.74,23.4Z" transform="translate(-21.54 -21.27)"/><path d="M1116,22.81v77.9h-10.51c-44.57.09-89.17-.6-133.72.56-29.53.78-56.82,9.57-77.82,32-16,17-24.08,38-28,60.45-7.69,43.95-8.15,87.89,4.09,131.19S912,392.41,956.31,398.8a226.85,226.85,0,0,0,31.05,2.11c39.53.24,79.06.09,118.58.09h9.9v78.59a38.06,38.06,0,0,1-4.57.58c-47.55-.05-95.14,1.13-142.63-.57-46.13-1.64-88.95-14.74-124-46.7-27.2-24.78-43.61-56-52.31-91.2C776.78,279,776.45,216,794.33,153.76c20.58-71.6,69-113.61,142.31-126.47A321.75,321.75,0,0,1,987.13,23c39.22-.61,78.46-.19,117.69-.19Z" transform="translate(-21.54 -21.27)"/><path d="M358.27,479.89H271.46c1.61-4.05,2.92-7.57,4.38-11q81.29-192.78,162.6-385.55,4-9.41,7.93-18.81c8.76-20.63,24.3-33.12,46.09-38.11,25.28-5.79,50.51-6.29,75.77.31,21.69,5.66,36.61,19.06,45.21,39.39q39.81,94,79.28,188.24c1,2.39,1.77,4.89,3,8.24l-79.89,5.55-23.28-58.85Q574.06,162.64,555.57,116a104.75,104.75,0,0,0-5.76-12c-4.34-7.84-10.77-12.2-20.15-12.19-9.86,0-17.7,3.58-21.65,12.64-8,18.43-15.68,37.06-23.08,55.76Q423.28,315.9,361.83,471.67C360.75,474.4,359.5,477.06,358.27,479.89Z" transform="translate(-21.54 -21.27)"/><path d="M770.05,268.77c1.53,15.66,2.94,30.06,4.5,46.06L421.68,350.91l23.7-60.21Z" transform="translate(-21.54 -21.27)"/><path d="M1650,202.43c-2.29-12.77-4.3-23.94-6.48-36a77.09,77.09,0,0,1,6.68,4.24c26.84,21.52,57.89,31.77,91.85,34.43,6.2.48,12.36,1.54,18.53,2.39.85.12,1.64.58,2.75,2.37-16.82,3.47-33.5,8.1-50.49,10.2-48.59,6-97.29,11.14-146,16.32-44.56,4.74-89.16,9.14-133.75,13.58-39,3.87-78,7.57-117,11.38-14.77,1.44-29.53,3-44.3,4.45-5.29.51-10.6.81-16.81,1.27V233.51Z" transform="translate(-21.54 -21.27)"/><path d="M787.88,480H699.51c-18.41-46.61-36.76-93-55.58-140.66l81.1-8.31C745.84,380.41,766.6,429.61,787.88,480Z" transform="translate(-21.54 -21.27)"/><path d="M875.72,304.83c-1.38-14.88-2.64-28.53-4-43.33L1152.06,241v36.46Z" transform="translate(-21.54 -21.27)"/></svg>
-	<h2 class="motto">Creative ideas today. Safer pilots tomorrow. </h2>
-</section>
-  
-  <footer>
-    <article class="footer_column">
-      <h3>ABOUT</h3>
-      <p>3D modeling, texturing, coding, testing, and more. Taking the project lifecycle from start to finish, FACO does it all. The goal is simple. Develop affordable, repeatable, and fun performance-based learning which motivates pilots of any level to develop their skills for all possible scenarios. Try challenging yourself to be a safer pilot today by visiting the "Of The Day" webpage.  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </p>
+    <div class="header-menu" data-section-theme="black">
+      <div class="header-menu-bg"></div>
+      <div class="header-menu-nav">
+        <nav class="header-menu-nav-list">
+          <div data-folder="root" class="header-menu-nav-folder">
+            <div class="header-menu-nav-folder-content">
+              <div>
+                <div class="header-menu-nav-item">
+                  <a href="about.html">
+                    <div class="header-menu-nav-item-content">
+                      About
+                    </div>
+                  </a>
+                </div>
+                <div class="header-menu-nav-item">
+                  <a data-folder-id="training" href="hardware.html">
+                    <div class="header-menu-nav-item-content">
+                      <span class="visually-hidden">Folder:</span>
+                      <span class="header-nav-folder-title-text">Training</span>
+                      <span class="header-dropdown-icon header-dropdown-flip" style="margin-left:0.15em;width:1em;height:1em"><svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" stroke-linecap="square" stroke-linejoin="miter" stroke-width="0.5px"><use href="#openArrowHead"></use></svg></span></div>
+                  </a>
+                </div>
+                <div class="header-menu-nav-item">
+                  <a href="links.html">
+                    <div class="header-menu-nav-item-content">
+                      Links
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="header-menu-cta">
+              <a class="btn sqs-button-element--secondary" href="contact.html">
+                Contact
+              </a>
+            </div>
+          </div><div data-folder="training" class="header-menu-nav-folder">
+            <div class="header-menu-nav-folder-content">
+              <div class="header-menu-controls header-menu-nav-item">
+                <a class="header-menu-controls-control header-menu-controls-control--active" data-action="back" href="index.html">
+                  <span class="header-dropdown-icon header-dropdown-flip" style="margin-right:0.15em;width:1em;height:1em"><svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" stroke-linecap="square" stroke-linejoin="miter" stroke-width="0.5px"><use href="#openArrowHead"></use></svg></span><span>Back</span>
+                </a>
+              </div>
+              <div class="header-menu-nav-item">
+                <a href="hardware.html">
+                  <div class="header-menu-nav-item-content">
+                    Hardware
+                  </div>
+                </a>
+              </div>
+              <div class="header-menu-nav-item">
+                <a href="software.html">
+                  <div class="header-menu-nav-item-content">
+                    Software
+                  </div>
+                </a>
+              </div>
+              <div class="header-menu-nav-item">
+                <a href="learning.html">
+                  <div class="header-menu-nav-item-content">
+                    Learning
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="page" role="main">
+    <article class="page-regions">
+      <section class="region">
+        <section data-section-theme="black" class="page-section full-bleed-section section-height--small content-width--wide horizontal-alignment--center vertical-alignment--top hero-gradient" data-sqsp-section="fluid-engine">
+          <div class="section-border">
+            <div class="section-background">
+            </div>
+          </div>
+          <div class="content-wrapper">
+            <div class="content">
+              <div data-fluid-engine="true"><style>.fe-6a88957c2b85da4e7f93d1f0 {
+                  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 0.0px);
+                  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (8 - 1)) ) / 8 );
+                  display: grid;
+                  position: relative;
+                  grid-area: 1/1/-1/-1;
+                  grid-template-rows: repeat(21,minmax(24px, auto));
+                  grid-template-columns:
+                  minmax(var(--grid-gutter), 1fr)
+                  repeat(8, minmax(0, var(--cell-max-width)))
+                  minmax(var(--grid-gutter), 1fr);
+                  row-gap: 0.0px;
+                  column-gap: 0.0px;
+                  overflow-x: hidden;
+                  overflow-x: clip;
+                  }
+                  @media (min-width: 768px) {
+                  .background-width--inset .fe-6a88957c2b85da4e7f93d1f0 {
+                  --inset-padding: calc(var(--sqs-site-gutter) * 2);
+                  }
+                  .fe-6a88957c2b85da4e7f93d1f0 {
+                  --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 0.0px);
+                  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (24 - 1)) ) / 24 );
+                  --inset-padding: 0vw;
+                  --row-height-scaling-factor: 0.0215;
+                  --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
+                  grid-template-rows: repeat(16,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
+                  grid-template-columns:
+                  minmax(var(--grid-gutter), 1fr)
+                  repeat(24, minmax(0, var(--cell-max-width)))
+                  minmax(var(--grid-gutter), 1fr);
+                  }
+                  }
+                  .fe-block-3bbbebb7eee70d5ff016 {
+                  grid-area: 1/2/8/10;
+                  z-index: 0
+                  }
+                  .fe-block-3bbbebb7eee70d5ff016 .sqs-block {
+                  justify-content: flex-start;
+                  }
+                  .fe-block-3bbbebb7eee70d5ff016 .sqs-block-alignment-wrapper {
+                  align-items: flex-start;
+                  }
+                  @media (min-width: 768px) {
+                  .fe-block-3bbbebb7eee70d5ff016 {
+                  grid-area: 7/2/12/19;
+                  z-index: 0;
+                  }
+                  .fe-block-3bbbebb7eee70d5ff016 .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-3bbbebb7eee70d5ff016 .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  }
+                  .fe-block-03106ac58185313d5b23 {
+                  grid-area: 14/2/19/10;
+                  z-index: 2
+                  }
+                  .fe-block-03106ac58185313d5b23 .sqs-block {
+                  justify-content: flex-start;
+                  }
+                  .fe-block-03106ac58185313d5b23 .sqs-block-alignment-wrapper {
+                  align-items: flex-start;
+                  }
+                  @media (min-width: 768px) {
+                  .fe-block-03106ac58185313d5b23 {
+                  grid-area: 13/2/17/11;
+                  z-index: 2;
+                  }
+                  .fe-block-03106ac58185313d5b23 .sqs-block {
+                  justify-content: flex-start;
+                  }
+                  .fe-block-03106ac58185313d5b23 .sqs-block-alignment-wrapper {
+                  align-items: flex-start;
+                  }
+                  }</style><div class="fluid-engine fe-6a88957c2b85da4e7f93d1f0"><div class="fe-block-3bbbebb7eee70d5ff016"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-3bbbebb7eee70d5ff016"><div class="sqs-block-content"><div>
+                          <div class="sqs-html-content"><h1 class="looks-h2" style="white-space:pre-wrap"><strong>Creative ideas today for the pilots of tomorrow.</strong></h1></div>
+                          <style>#block-3bbbebb7eee70d5ff016 {
+                            --stroke-style: none;--stroke-thickness: 6px;
+                            }
+                            #block-3bbbebb7eee70d5ff016 .sqs-html-content {
+                            --tweak-text-block-padding: 6% 6% 6% 6%;
+                            --tweak-text-block-padding: initial;
+                            }
+                            .fe-block-3bbbebb7eee70d5ff016 {
+                            mix-blend-mode: var(--tweak-text-block-blend
+                            );
+                            border-radius: var(--tweak-text-block-radius);
+                            }
+                            .fe-block-3bbbebb7eee70d5ff016 {
+                            --tweak-text-block-radius: 0px 0px 0px 0px;
+                            }
+                            .fe-block-3bbbebb7eee70d5ff016 {
+                            --tweak-text-block-blend
+                            : normal;
+                            }
+                            .fe-block-3bbbebb7eee70d5ff016 {
+                            --blur-value: blur(15px);}</style>
+                          <style></style>
+                        </div>
+                      </div></div></div><div class="fe-block-03106ac58185313d5b23"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-03106ac58185313d5b23"><div class="sqs-block-content"><div>
+                          <div class="sqs-html-content"><p style="white-space:pre-wrap">Providing accessible, repeatable, and engaging performance-based learning that inspires pilots at every level to build proficiency, enhance decision-making, and prepare for a wide range of real-world scenarios.</p></div>
+                          <style>#block-03106ac58185313d5b23 {
+                            --stroke-style: none;--stroke-thickness: 6px;
+                            }
+                            #block-03106ac58185313d5b23 .sqs-html-content {
+                            --tweak-text-block-padding: 6% 6% 6% 6%;
+                            --tweak-text-block-padding: initial;
+                            }
+                            .fe-block-03106ac58185313d5b23 {
+                            mix-blend-mode: var(--tweak-text-block-blend
+                            );
+                            border-radius: var(--tweak-text-block-radius);
+                            }
+                            .fe-block-03106ac58185313d5b23 {
+                            --tweak-text-block-radius: 0px 0px 0px 0px;
+                            }
+                            .fe-block-03106ac58185313d5b23 {
+                            --tweak-text-block-blend
+                            : normal;
+                            }
+                            .fe-block-03106ac58185313d5b23 {
+                            --blur-value: blur(15px);}</style>
+                          <style></style>
+                        </div>
+                      </div></div></div></div></div>
+            </div>
+          </div>
+        </section>
+        <section data-section-theme="white" class="page-section full-bleed-section section-height--small content-width--wide horizontal-alignment--center vertical-alignment--middle white" data-sqsp-section="fluid-engine">
+          <div class="section-border">
+            <div class="section-background">
+            </div>
+          </div>
+          <div class="content-wrapper">
+            <div class="content">
+              <div data-fluid-engine="true"><style>.fe-6a88f030d68b12316ad06e06 {
+                  --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
+                  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
+                  display: grid;
+                  position: relative;
+                  grid-area: 1/1/-1/-1;
+                  grid-template-rows: repeat(33,minmax(24px, auto));
+                  grid-template-columns:
+                  minmax(var(--grid-gutter), 1fr)
+                  repeat(8, minmax(0, var(--cell-max-width)))
+                  minmax(var(--grid-gutter), 1fr);
+                  row-gap: 11.0px;
+                  column-gap: 11.0px;
+                  overflow-x: hidden;
+                  overflow-x: clip;
+                  }
+                  @media (min-width: 768px) {
+                  .background-width--inset .fe-6a88f030d68b12316ad06e06 {
+                  --inset-padding: calc(var(--sqs-site-gutter) * 2);
+                  }
+                  .fe-6a88f030d68b12316ad06e06 {
+                  --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
+                  --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
+                  --inset-padding: 0vw;
+                  --row-height-scaling-factor: 0.0215;
+                  --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
+                  grid-template-rows: repeat(11,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
+                  grid-template-columns:
+                  minmax(var(--grid-gutter), 1fr)
+                  repeat(24, minmax(0, var(--cell-max-width)))
+                  minmax(var(--grid-gutter), 1fr);
+                  }
+                  }
+                  .fe-block-07936cc5bb0577e81ee2 {
+                  grid-area: 1/2/12/10;
+                  z-index: 0
+                  }
+                  .fe-block-07936cc5bb0577e81ee2 .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-07936cc5bb0577e81ee2 .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  @media (min-width: 768px) {
+                  .fe-block-07936cc5bb0577e81ee2 {
+                  grid-area: 1/2/12/10;
+                  z-index: 0;
+                  }
+                  .fe-block-07936cc5bb0577e81ee2 .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-07936cc5bb0577e81ee2 .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  }
+                  .fe-block-c3434bf73bdf346b3e80 {
+                  grid-area: 5/2/8/10;
+                  z-index: 1
+                  }
+                  .fe-block-c3434bf73bdf346b3e80 .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-c3434bf73bdf346b3e80 .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  @media (min-width: 768px) {
+                  .fe-block-c3434bf73bdf346b3e80 {
+                  grid-area: 5/2/7/10;
+                  z-index: 1;
+                  }
+                  .fe-block-c3434bf73bdf346b3e80 .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-c3434bf73bdf346b3e80 .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  }
+                  .fe-block-10b1d0f6637195d24dec {
+                  grid-area: 12/2/23/10;
+                  z-index: 2
+                  }
+                  .fe-block-10b1d0f6637195d24dec .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-10b1d0f6637195d24dec .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  @media (min-width: 768px) {
+                  .fe-block-10b1d0f6637195d24dec {
+                  grid-area: 1/10/12/18;
+                  z-index: 2;
+                  }
+                  .fe-block-10b1d0f6637195d24dec .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-10b1d0f6637195d24dec .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  }
+                  .fe-block-9f42e395ff474671ba9c {
+                  grid-area: 16/2/19/10;
+                  z-index: 3
+                  }
+                  .fe-block-9f42e395ff474671ba9c .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-9f42e395ff474671ba9c .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  @media (min-width: 768px) {
+                  .fe-block-9f42e395ff474671ba9c {
+                  grid-area: 5/10/7/18;
+                  z-index: 3;
+                  }
+                  .fe-block-9f42e395ff474671ba9c .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-9f42e395ff474671ba9c .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  }
+                  .fe-block-32573d105302d259808c {
+                  grid-area: 23/2/34/10;
+                  z-index: 4
+                  }
+                  .fe-block-32573d105302d259808c .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-32573d105302d259808c .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  @media (min-width: 768px) {
+                  .fe-block-32573d105302d259808c {
+                  grid-area: 1/18/12/26;
+                  z-index: 4;
+                  }
+                  .fe-block-32573d105302d259808c .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-32573d105302d259808c .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  }
+                  .fe-block-f4d445ad2663a478a658 {
+                  grid-area: 27/2/30/10;
+                  z-index: 5
+                  }
+                  .fe-block-f4d445ad2663a478a658 .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-f4d445ad2663a478a658 .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  @media (min-width: 768px) {
+                  .fe-block-f4d445ad2663a478a658 {
+                  grid-area: 5/18/7/26;
+                  z-index: 5;
+                  }
+                  .fe-block-f4d445ad2663a478a658 .sqs-block {
+                  justify-content: center;
+                  }
+                  .fe-block-f4d445ad2663a478a658 .sqs-block-alignment-wrapper {
+                  align-items: center;
+                  }
+                  }</style><div class="fluid-engine fe-6a88f030d68b12316ad06e06"><div class="fe-block-07936cc5bb0577e81ee2"><div class="sqs-block sqs-block-image" data-definition-name="website.components.imageFluid" id="block-07936cc5bb0577e81ee2"><div class="sqs-block-content">
+                        <div class="image-block-outer-wrapper design-layout-fluid image-position-left">
+                          <div class="fluid-image-animation-wrapper sqs-image sqs-block-alignment-wrapper" data-animation-role="image">
+                            <div class="fluid-image-container sqs-image-content visitor-mode">
+                              <div class="js-content-mode-element-wrapper js-content-mode-element-system_desktop">
+                                <a class="sqs-block-image-link js-content-mode-element content-fill" href="hardware.html">
+                                  <img data-sqsp-image-block-image="" alt="3D CAD modelling and 3D Modeling example of flight instrument panels." src="img/harware.jpg" width="1530" height="1139" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                                  <div class="fluidImageOverlay"></div>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                          <style>#block-07936cc5bb0577e81ee2 {
+                            --image-component-focal-point: 50% 50%;
+                            --image-component-object-fit: cover;
+                            --image-component-overlay-opacity: 1;
+                            --image-component-overlay-blend-mode: normal;
+                            --image-component-native-aspect-ratio: 1530/1139;
+                            --image-block-overlay-color: hsla(0, 0%, 0%, 0.4)
+                            ;
+                            }
+                            #block-07936cc5bb0577e81ee2 .fluid-image-container.visitor-mode {
+                            overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                            }
+                            #block-07936cc5bb0577e81ee2 .js-content-mode-element-wrapper {
+                            position: relative;
+                            width: 100%;
+                            height: 100%;
+                            display: none;
+                            }
+                            #block-07936cc5bb0577e81ee2 .js-content-mode-element-system_desktop {
+                            display: block;
+                            }</style>
+                          <style>.fe-block-07936cc5bb0577e81ee2 {
+                            --opacity: 100%;
+                            --translate-x: 0px;
+                            --translate-y: 0px;
+                            --rotation: 0deg;
+                            --scale-x: 100%;
+                            --scale-y: 100%;
+                            --skew-x: 0deg;
+                            --skew-y: 0deg;
+                            --origin-x: 50%;
+                            --origin-y: 50%;
+                            --block-transform: none;
+                            opacity: var(--opacity, 1);
+                            transform: var(--block-transform);
+                            transform-origin: var(--origin-x) var(--origin-y);
+                            }</style><style></style>
+                          <style media="(prefers-reduced-motion: no-preference)">.fe-block-07936cc5bb0577e81ee2:not([data-m-id]) {
+                            --m-offset-x: 0px;
+                            --m-offset-y: 0px;
+                            --m-offset-z: 0px;
+                            --m-scale-x: 1;
+                            --m-scale-y: 1;
+                            --m-scale-z: 1;
+                            --m-rotation-x: 0deg;
+                            --m-rotation-y: 0deg;
+                            --m-rotation-z: 0deg;
+                            --m-skew-x: 0deg;
+                            --m-skew-y: 0deg;
+                            --m-skew-z: 0deg;
+                            --m-opacity: 1;
+                            opacity: calc(var(--m-opacity));
+                            transform: translate3d(
+                            calc(var(--m-offset-x)),
+                            calc(var(--m-offset-y)),
+                            0
+                            )
+                            rotateZ(calc(var(--m-rotation-z)))
+                            scaleX(calc(var(--m-scale-x)))
+                            scaleY(calc(var(--m-scale-y)))
+                            skewX(calc(var(--m-skew-x)))
+                            skewY(calc(var(--m-skew-y)));
+                            }</style>
+                        </div>
+                      </div></div></div><div class="fe-block-c3434bf73bdf346b3e80"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-c3434bf73bdf346b3e80"><div class="sqs-block-content"><div>
+                          <div class="sqs-html-content"><h2 style="text-align:center;white-space:pre-wrap"><span class="sqsrte-text-color--white">Hardware</span></h2></div>
+                          <style>#block-c3434bf73bdf346b3e80 {
+                            --stroke-style: none;--stroke-thickness: 6px;
+                            }
+                            #block-c3434bf73bdf346b3e80 .sqs-html-content {
+                            --tweak-text-block-padding: 6% 6% 6% 6%;
+                            --tweak-text-block-padding: initial;
+                            }
+                            .fe-block-c3434bf73bdf346b3e80 {
+                            mix-blend-mode: var(--tweak-text-block-blend
+                            );
+                            border-radius: var(--tweak-text-block-radius);
+                            }
+                            .fe-block-c3434bf73bdf346b3e80 {
+                            --tweak-text-block-radius: 0px 0px 0px 0px;
+                            }
+                            .fe-block-c3434bf73bdf346b3e80 {
+                            --tweak-text-block-blend
+                            : normal;
+                            }
+                            .fe-block-c3434bf73bdf346b3e80 {
+                            --blur-value: blur(15px);}</style>
+                          <style></style>
+                        </div>
+                      </div></div></div><div class="fe-block-10b1d0f6637195d24dec"><div class="sqs-block sqs-block-image" data-definition-name="website.components.imageFluid" id="block-10b1d0f6637195d24dec"><div class="sqs-block-content">
+                        <div class="image-block-outer-wrapper design-layout-fluid image-position-left">
+                          <div class="fluid-image-animation-wrapper sqs-image sqs-block-alignment-wrapper" data-animation-role="image">
+                            <div class="fluid-image-container sqs-image-content visitor-mode">
+                              <div class="js-content-mode-element-wrapper js-content-mode-element-system_desktop">
+                                <a class="sqs-block-image-link js-content-mode-element content-fill" href="software.html">
+                                  <img data-sqsp-image-block-image="" alt="3D wireframe model of a fighter jet used in training software." src="img/hardware.png" width="512" height="400" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                                  <div class="fluidImageOverlay"></div>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                          <style>#block-10b1d0f6637195d24dec {
+                            --image-component-focal-point: 0% 61.603850240640035%;
+                            --image-component-object-fit: cover;
+                            --image-component-overlay-opacity: 1;
+                            --image-component-overlay-blend-mode: normal;
+                            --image-component-native-aspect-ratio: 512/400;
+                            --image-block-overlay-color: hsla(0, 0%, 0%, 0.4)
+                            ;
+                            }
+                            #block-10b1d0f6637195d24dec .fluid-image-container.visitor-mode {
+                            overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                            }
+                            #block-10b1d0f6637195d24dec .js-content-mode-element-wrapper {
+                            position: relative;
+                            width: 100%;
+                            height: 100%;
+                            display: none;
+                            }
+                            #block-10b1d0f6637195d24dec .js-content-mode-element-system_desktop {
+                            display: block;
+                            }</style>
+                          <style>.fe-block-10b1d0f6637195d24dec {
+                            --opacity: 100%;
+                            --translate-x: 0px;
+                            --translate-y: 0px;
+                            --rotation: 0deg;
+                            --scale-x: 100%;
+                            --scale-y: 100%;
+                            --skew-x: 0deg;
+                            --skew-y: 0deg;
+                            --origin-x: 50%;
+                            --origin-y: 50%;
+                            --block-transform: none;
+                            opacity: var(--opacity, 1);
+                            transform: var(--block-transform);
+                            transform-origin: var(--origin-x) var(--origin-y);
+                            }</style><style></style>
+                          <style media="(prefers-reduced-motion: no-preference)">.fe-block-10b1d0f6637195d24dec:not([data-m-id]) {
+                            --m-offset-x: 0px;
+                            --m-offset-y: 0px;
+                            --m-offset-z: 0px;
+                            --m-scale-x: 1;
+                            --m-scale-y: 1;
+                            --m-scale-z: 1;
+                            --m-rotation-x: 0deg;
+                            --m-rotation-y: 0deg;
+                            --m-rotation-z: 0deg;
+                            --m-skew-x: 0deg;
+                            --m-skew-y: 0deg;
+                            --m-skew-z: 0deg;
+                            --m-opacity: 1;
+                            opacity: calc(var(--m-opacity));
+                            transform: translate3d(
+                            calc(var(--m-offset-x)),
+                            calc(var(--m-offset-y)),
+                            0
+                            )
+                            rotateZ(calc(var(--m-rotation-z)))
+                            scaleX(calc(var(--m-scale-x)))
+                            scaleY(calc(var(--m-scale-y)))
+                            skewX(calc(var(--m-skew-x)))
+                            skewY(calc(var(--m-skew-y)));
+                            }</style>
+                        </div>
+                      </div></div></div><div class="fe-block-9f42e395ff474671ba9c"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-9f42e395ff474671ba9c"><div class="sqs-block-content"><div>
+                          <div class="sqs-html-content"><h2 style="text-align:center;white-space:pre-wrap"><span class="sqsrte-text-color--white">Software</span></h2></div>
+                          <style>#block-9f42e395ff474671ba9c {
+                            --stroke-style: none;--stroke-thickness: 6px;
+                            }
+                            #block-9f42e395ff474671ba9c .sqs-html-content {
+                            --tweak-text-block-padding: 6% 6% 6% 6%;
+                            --tweak-text-block-padding: initial;
+                            }
+                            .fe-block-9f42e395ff474671ba9c {
+                            mix-blend-mode: var(--tweak-text-block-blend
+                            );
+                            border-radius: var(--tweak-text-block-radius);
+                            }
+                            .fe-block-9f42e395ff474671ba9c {
+                            --tweak-text-block-radius: 0px 0px 0px 0px;
+                            }
+                            .fe-block-9f42e395ff474671ba9c {
+                            --tweak-text-block-blend
+                            : normal;
+                            }
+                            .fe-block-9f42e395ff474671ba9c {
+                            --blur-value: blur(15px);}</style>
+                          <style></style>
+                        </div>
+                      </div></div></div><div class="fe-block-32573d105302d259808c"><div class="sqs-block sqs-block-image" data-definition-name="website.components.imageFluid" id="block-32573d105302d259808c"><div class="sqs-block-content">
+                        <div class="image-block-outer-wrapper design-layout-fluid image-position-left">
+                          <div class="fluid-image-animation-wrapper sqs-image sqs-block-alignment-wrapper" data-animation-role="image">
+                            <div class="fluid-image-container sqs-image-content visitor-mode">
+                              <div class="js-content-mode-element-wrapper js-content-mode-element-system_desktop">
+                                <a class="sqs-block-image-link js-content-mode-element content-fill" href="learning.html">
+                                  <img data-sqsp-image-block-image="" alt="Two military fighter jets mutual support during routine training." src="img/card.jpg" width="858" height="938" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                                  <div class="fluidImageOverlay"></div>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                          <style>#block-32573d105302d259808c {
+                            --image-component-focal-point: 50% 50%;
+                            --image-component-object-fit: cover;
+                            --image-component-overlay-opacity: 1;
+                            --image-component-overlay-blend-mode: normal;
+                            --image-component-native-aspect-ratio: 858/938;
+                            --image-block-overlay-color: hsla(0, 0%, 0%, 0.4)
+                            ;
+                            }
+                            #block-32573d105302d259808c .fluid-image-container.visitor-mode {
+                            overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                            }
+                            #block-32573d105302d259808c .js-content-mode-element-wrapper {
+                            position: relative;
+                            width: 100%;
+                            height: 100%;
+                            display: none;
+                            }
+                            #block-32573d105302d259808c .js-content-mode-element-system_desktop {
+                            display: block;
+                            }</style>
+                          <style>.fe-block-32573d105302d259808c {
+                            --opacity: 100%;
+                            --translate-x: 0px;
+                            --translate-y: 0px;
+                            --rotation: 0deg;
+                            --scale-x: 100%;
+                            --scale-y: 100%;
+                            --skew-x: 0deg;
+                            --skew-y: 0deg;
+                            --origin-x: 50%;
+                            --origin-y: 50%;
+                            --block-transform: none;
+                            opacity: var(--opacity, 1);
+                            transform: var(--block-transform);
+                            transform-origin: var(--origin-x) var(--origin-y);
+                            }</style><style></style>
+                          <style media="(prefers-reduced-motion: no-preference)">.fe-block-32573d105302d259808c:not([data-m-id]) {
+                            --m-offset-x: 0px;
+                            --m-offset-y: 0px;
+                            --m-offset-z: 0px;
+                            --m-scale-x: 1;
+                            --m-scale-y: 1;
+                            --m-scale-z: 1;
+                            --m-rotation-x: 0deg;
+                            --m-rotation-y: 0deg;
+                            --m-rotation-z: 0deg;
+                            --m-skew-x: 0deg;
+                            --m-skew-y: 0deg;
+                            --m-skew-z: 0deg;
+                            --m-opacity: 1;
+                            opacity: calc(var(--m-opacity));
+                            transform: translate3d(
+                            calc(var(--m-offset-x)),
+                            calc(var(--m-offset-y)),
+                            0
+                            )
+                            rotateZ(calc(var(--m-rotation-z)))
+                            scaleX(calc(var(--m-scale-x)))
+                            scaleY(calc(var(--m-scale-y)))
+                            skewX(calc(var(--m-skew-x)))
+                            skewY(calc(var(--m-skew-y)));
+                            }</style>
+                        </div>
+                      </div></div></div><div class="fe-block-f4d445ad2663a478a658"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-f4d445ad2663a478a658"><div class="sqs-block-content"><div>
+                          <div class="sqs-html-content"><h2 style="text-align:center;white-space:pre-wrap"><span class="sqsrte-text-color--white">Learning</span></h2></div>
+                          <style>#block-f4d445ad2663a478a658 {
+                            --stroke-style: none;--stroke-thickness: 6px;
+                            }
+                            #block-f4d445ad2663a478a658 .sqs-html-content {
+                            --tweak-text-block-padding: 6% 6% 6% 6%;
+                            --tweak-text-block-padding: initial;
+                            }
+                            .fe-block-f4d445ad2663a478a658 {
+                            mix-blend-mode: var(--tweak-text-block-blend
+                            );
+                            border-radius: var(--tweak-text-block-radius);
+                            }
+                            .fe-block-f4d445ad2663a478a658 {
+                            --tweak-text-block-radius: 0px 0px 0px 0px;
+                            }
+                            .fe-block-f4d445ad2663a478a658 {
+                            --tweak-text-block-blend
+                            : normal;
+                            }
+                            .fe-block-f4d445ad2663a478a658 {
+                            --blur-value: blur(15px);}</style>
+                          <style></style>
+                        </div>
+                      </div></div></div></div></div>
+            </div>
+          </div>
+        </section>
+      </section>
     </article>
-    <article class="footer_column">
-      <h3>PROJECTS</h3>
-      <p><strong>F-15C for X-Plane Flight Simulator</strong> - Accurate aircraft model built by FACO used for flight simulation research and testing.&nbsp; </p>
-      <p><strong>DIY Interactive Home VR Cockpit</strong> - Small enough to fit in your closet, these plans allow VR users to keep their VR headsets over their eyes&nbsp;and reach out with their hands to control the learning experience.&nbsp; &nbsp; &nbsp; &nbsp;</p>
-    </article>
+  </main>
+  <footer class="sections" id="footer-sections">
+    <section data-section-theme="black" class="page-section full-bleed-section section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle" data-sqsp-section="fluid-engine">
+      <div class="section-border">
+        <div class="section-background">
+        </div>
+      </div>
+      <div class="content-wrapper" style="padding-top:calc(0vmax / 10);padding-bottom:calc(0vmax / 10)">
+        <div class="content">
+          <div data-fluid-engine="true"><style>.fe-6a88957a2b85da4e7f93d098 {
+              --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 0.0px);
+              --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (8 - 1)) ) / 8 );
+              display: grid;
+              position: relative;
+              grid-area: 1/1/-1/-1;
+              grid-template-rows: repeat(22,minmax(24px, auto));
+              grid-template-columns:
+              minmax(var(--grid-gutter), 1fr)
+              repeat(8, minmax(0, var(--cell-max-width)))
+              minmax(var(--grid-gutter), 1fr);
+              row-gap: 0.0px;
+              column-gap: 0.0px;
+              overflow-x: hidden;
+              overflow-x: clip;
+              }
+              @media (min-width: 768px) {
+              .background-width--inset .fe-6a88957a2b85da4e7f93d098 {
+              --inset-padding: calc(var(--sqs-site-gutter) * 2);
+              }
+              .fe-6a88957a2b85da4e7f93d098 {
+              --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 0.0px);
+              --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (24 - 1)) ) / 24 );
+              --inset-padding: 0vw;
+              --row-height-scaling-factor: 0.0215;
+              --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
+              grid-template-rows: repeat(8,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
+              grid-template-columns:
+              minmax(var(--grid-gutter), 1fr)
+              repeat(24, minmax(0, var(--cell-max-width)))
+              minmax(var(--grid-gutter), 1fr);
+              }
+              }
+              .fe-block-9e5acb73d4e9a1a26168 {
+              grid-area: 2/2/8/10;
+              z-index: 12
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-9e5acb73d4e9a1a26168 {
+              grid-area: 2/8/7/12;
+              z-index: 12;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-3914ee11ae7b21fea447 {
+              grid-area: 9/2/13/10;
+              z-index: 11
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-3914ee11ae7b21fea447 {
+              grid-area: 2/16/5/20;
+              z-index: 11;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 {
+              grid-area: 16/5/17/7;
+              z-index: 13
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              @media (min-width: 768px) {
+              .fe-block-yui_3_17_2_1_1787356823949_8946 {
+              grid-area: 2/12/4/16;
+              z-index: 13;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }
+              .fe-block-cbc0320381f03c693d1e {
+              grid-area: 18/2/22/10;
+              z-index: 12
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-cbc0320381f03c693d1e {
+              grid-area: 5/12/8/16;
+              z-index: 12;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-d93278f9d38813ed58bb {
+              grid-area: 21/2/22/10;
+              z-index: 10
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              @media (min-width: 768px) {
+              .fe-block-d93278f9d38813ed58bb {
+              grid-area: 7/2/8/26;
+              z-index: 10;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }
+              .fe-block-7398f3109dfdcd3827c6 {
+              grid-area: 22/2/23/10;
+              z-index: 8
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-7398f3109dfdcd3827c6 {
+              grid-area: 8/11/9/17;
+              z-index: 8;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }</style><div class="fluid-engine fe-6a88957a2b85da4e7f93d098"><div class="fe-block-9e5acb73d4e9a1a26168"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-9e5acb73d4e9a1a26168"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">Menu</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap"><a href="index.html">Home</a><br><a href="hardware.html">Hardware</a><br><a href="software.html">Software</a><br><a href="learning.html">Learning</a></p></div>
+                      <style>#block-9e5acb73d4e9a1a26168 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-9e5acb73d4e9a1a26168 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-3914ee11ae7b21fea447"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-3914ee11ae7b21fea447"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">About</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap"><a href="about.html">Learn More</a><br><a href="contact.html">Contact</a></p></div>
+                      <style>#block-3914ee11ae7b21fea447 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-3914ee11ae7b21fea447 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-yui_3_17_2_1_1787356823949_8946"><div class="sqs-block sqs-block-image" data-definition-name="website.components.imageFluid" id="block-yui_3_17_2_1_1787356823949_8946"><div class="sqs-block-content">
+                    <div class="image-block-outer-wrapper design-layout-fluid image-position-center">
+                      <div class="fluid-image-animation-wrapper sqs-image sqs-block-alignment-wrapper" data-animation-role="image">
+                        <div class="fluid-image-container sqs-image-content visitor-mode">
+                          <div class="js-content-mode-element-wrapper js-content-mode-element-system_desktop">
+                            <a class="sqs-block-image-link js-content-mode-element" href="index.html">
+                              <img data-sqsp-image-block-image="" alt="" src="img/logo_solid.png" width="1103" height="300" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                              <div class="fluidImageOverlay"></div>
+                            </a>
+                          </div>
+                          <div class="js-content-mode-element-wrapper js-content-mode-element-system_mobile">
+                            <a class="sqs-block-image-link js-content-mode-element" href="index.html">
+                              <img data-sqsp-image-block-image="" alt="" src="img/logo_solid.png" width="1103" height="300" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                              <div class="fluidImageOverlay"></div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <style>#block-yui_3_17_2_1_1787356823949_8946 {
+                        --image-component-focal-point: 50% 50%;
+                        --image-component-object-fit: contain;
+                        --image-component-overlay-opacity: 0;
+                        --image-component-overlay-blend-mode: normal;
+                        --image-component-native-aspect-ratio: 1103/300;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .fluid-image-container.visitor-mode {
+                        overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-wrapper {
+                        position: relative;
+                        width: 100%;
+                        height: 100%;
+                        display: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_desktop {
+                        display: block;
+                        }@media screen and (max-width: 767px) {
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_desktop {
+                        display: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_mobile {
+                        display: block;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 {
+                        --image-component-object-fit: contain;
+                        --image-component-overlay-opacity: 0;
+                        --image-component-overlay-blend-mode: normal;
+                        --image-component-native-aspect-ratio: 1103/300;
+                        --image-block-overlay-color: hsla(var(--black-hsl), 0.76)
+                        ;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .fluid-image-container.visitor-mode {
+                        overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                        }
+                        }</style>
+                      <style>.fe-block-yui_3_17_2_1_1787356823949_8946 {
+                        --opacity: 100%;
+                        --translate-x: 0px;
+                        --translate-y: 0px;
+                        --rotation: 0deg;
+                        --scale-x: 100%;
+                        --scale-y: 100%;
+                        --skew-x: 0deg;
+                        --skew-y: 0deg;
+                        --origin-x: 50%;
+                        --origin-y: 50%;
+                        --block-transform: none;
+                        opacity: var(--opacity, 1);
+                        transform: var(--block-transform);
+                        transform-origin: var(--origin-x) var(--origin-y);
+                        }</style><style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-cbc0320381f03c693d1e"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-cbc0320381f03c693d1e"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">Get in Touch</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap">contact@facosim.com</p></div>
+                      <style>#block-cbc0320381f03c693d1e {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-cbc0320381f03c693d1e .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-d93278f9d38813ed58bb"><div class="sqs-block sqs-block-horizontalrule" data-definition-name="website.components.horizontalrule"><div class="sqs-block-content">
+                    <div>
+                      <hr>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-7398f3109dfdcd3827c6"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-7398f3109dfdcd3827c6"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap" class="sqsrte-small">©2026 - FACO SIMULATIONS, LLC · <a href="/attribution" style="color:inherit">Credits and licenses</a></p></div>
+                      <style>#block-7398f3109dfdcd3827c6 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-7398f3109dfdcd3827c6 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div></div></div>
+        </div>
+      </div>
+    </section>
   </footer>
-  <section class="gallery">
-  </section>
-  <div class="copyright">&copy;2020 - FACO SIMULATIONS, LLC</div>
 </div>
-<!-- Main Container Ends -->
-</body>
-</html>
+<script src="js/site.js"></script><script src="js/navigation-enhancements.js"></script>
+</body></html>

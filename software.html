@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<script src="js/theme.js"></script>
+<title>Flight Simulation Software | FACO</title>
+<meta name="description" content="Flight simulation software for part-task pilot training: Sim Task Trainer, the Air Superiority Fighter F-15C add-on for X-Plane, and Auto Mouse Recenter for VR.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://facosim.com/software">
+<meta property="og:site_name" content="FACO">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flight Simulation Software | FACO">
+<meta property="og:description" content="Flight simulation software for part-task pilot training: Sim Task Trainer, the Air Superiority Fighter F-15C add-on for X-Plane, and Auto Mouse Recenter for VR.">
+<meta property="og:url" content="https://facosim.com/software">
+<meta property="og:image" content="https://facosim.com/img/software/air-sup-fighter.jpg">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="1400">
+<meta property="og:image:alt" content="Air Superiority Fighter logo over two F-15C aircraft.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Flight Simulation Software | FACO">
+<meta name="twitter:description" content="Flight simulation software for part-task pilot training: Sim Task Trainer, the Air Superiority Fighter F-15C add-on for X-Plane, and Auto Mouse Recenter for VR.">
+<meta name="twitter:image" content="https://facosim.com/img/software/air-sup-fighter.jpg">
+<meta name="twitter:image:alt" content="Air Superiority Fighter logo over two F-15C aircraft.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://facosim.com/#organization","name":"FACO Simulations, LLC","alternateName":"FACO","url":"https://facosim.com/","logo":{"@type":"ImageObject","url":"https://facosim.com/img/logo_solid.png","width":1103,"height":300},"email":"contact@facosim.com","slogan":"Creative ideas today for the pilots of tomorrow."},{"@type":"WebSite","@id":"https://facosim.com/#website","url":"https://facosim.com/","name":"FACO","alternateName":"FACO Simulations","inLanguage":"en-US","publisher":{"@id":"https://facosim.com/#organization"}},{"@type":"CollectionPage","@id":"https://facosim.com/software#webpage","url":"https://facosim.com/software","name":"Flight Simulation Software","description":"Flight simulation software for part-task pilot training: Sim Task Trainer, the Air Superiority Fighter F-15C add-on for X-Plane, and Auto Mouse Recenter for VR.","inLanguage":"en-US","isPartOf":{"@id":"https://facosim.com/#website"},"publisher":{"@id":"https://facosim.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://facosim.com/img/software/air-sup-fighter.jpg"},"mainEntity":{"@id":"https://facosim.com/software#list"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://facosim.com/"},{"@type":"ListItem","position":2,"name":"Software","item":"https://facosim.com/software"}]},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Sim Task Trainer","url":"https://facosim.com/software/sim-task-trainer","description":"Physics-driven AI wingmen and adaptive threats for flight simulators. In development."},{"@type":"ListItem","position":2,"name":"Air Superiority Fighter","url":"https://facosim.com/software/air-superiority-fighter","description":"An F-15C for X-Plane with a VR-ready cockpit, HUD and radar B-Scope."},{"@type":"ListItem","position":3,"name":"Auto Mouse Recenter","url":"https://facosim.com/software/auto-recenter","description":"A simple Windows program that resets the mouse position every few seconds."},{"@type":"ListItem","position":4,"name":"Other software projects","url":"https://facosim.com/software/other","description":"Projects currently in development."}],"@id":"https://facosim.com/software#list"}]}</script>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/dark-mode.css">
+</head>
+<body class="tweak-portfolio-grid-overlay-width-full tweak-portfolio-grid-overlay-height-large tweak-portfolio-grid-overlay-image-aspect-ratio-11-square tweak-portfolio-grid-overlay-show-text-after-hover primary-button-style-solid primary-button-shape-custom secondary-button-style-outline secondary-button-shape-custom header-overlay-alignment-left" tabindex="-1">
+<div id="siteWrapper" class="site-wrapper">
+  <header id="header" class="header" data-section-theme="light-bold" data-header-style="theme" data-first-focusable-element="" tabindex="-1">
+    <svg style="display:none" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="openArrowHead">
+        <path d="M18 7L11 14L4 7" fill="none"></path>
+      </symbol>
+    </svg>
+    <div class="sqs-announcement-bar-dropzone"></div>
+    <div class="header-announcement-bar-wrapper">
+      <a href="#page" class="header-skip-link sqs-button-element--primary">
+        Skip to Content
+      </a>
+      <div class="header-border" data-header-style="theme"></div>
+      <div class="header-dropshadow" data-header-style="theme" data-header-dropshadow="true" style="box-shadow:0px 12px 12px 0px"></div>
+      <div class="header-inner header-mobile-layout-logo-center-nav-left header-layout-nav-center">
+        <div class="header-background"></div>
+        <div class="header-display-desktop">
+          <div class="header-title-nav-wrapper">
+            <div class="header-title" data-animation-role="header-element">
+              <div class="header-title-logo">
+                <a href="index.html" data-animation-role="header-element">
+                  <img src="img/logo_solid.png" alt="FACO" style="display:block" fetchpriority="high" loading="eager" decoding="async">
+                </a>
+              </div>
+            </div>
+            <div class="header-nav">
+              <div class="header-nav-wrapper">
+                <nav class="header-nav-list">
+                  <div class="header-nav-item">
+                    <a href="about.html" data-animation-role="header-element">
+                      About
+                    </a>
+                  </div>
+                  <div class="header-nav-item header-nav-item--folder header-nav-item--active">
+                    <button class="header-nav-folder-title" data-animation-role="header-element" aria-expanded="false" aria-controls="training" aria-current="true">
+                      <span class="header-nav-folder-title-text">
+                        Training
+                      </span>
+                    </button>
+                    <div class="header-nav-folder-content" id="training">
+                      <div class="header-nav-folder-item">
+                        <a href="hardware.html">
+                          <span class="header-nav-folder-item-content">
+                            Hardware
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item header-nav-folder-item--active">
+                        <a href="software.html" aria-current="page">
+                          <span class="header-nav-folder-item-content">
+                            Software
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item">
+                        <a href="learning.html">
+                          <span class="header-nav-folder-item-content">
+                            Learning
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="header-nav-item">
+                    <a href="links.html" data-animation-role="header-element">
+                      Links
+                    </a>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+          <div class="header-actions header-actions--right">
+            <div class="showOnMobile">
+            </div>
+            <div class="showOnDesktop">
+            </div>
+            <div class="header-actions-action header-actions-action--cta" data-animation-role="header-element">
+              <a class="btn sqs-button-element--secondary" href="contact.html">
+                Contact
+              </a>
+            </div>
+          </div>
+          <style>.top-bun,
+            .patty,
+            .bottom-bun {
+            height: 1px;
+            }</style>
+          <div class="header-burger" data-animation-role="header-element">
+            <button class="header-burger-btn burger" aria-label="Open menu" aria-expanded="false">
+              <div class="burger-box">
+                <div class="burger-inner header-menu-icon-doubleLineHamburger">
+                  <div class="top-bun"></div>
+                  <div class="patty"></div>
+                  <div class="bottom-bun"></div>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+        <div class="header-display-mobile">
+          <style>.top-bun,
+            .patty,
+            .bottom-bun {
+            height: 1px;
+            }</style>
+          <div class="header-burger" data-animation-role="header-element">
+            <button class="header-burger-btn burger" aria-label="Open menu" aria-expanded="false">
+              <div class="burger-box">
+                <div class="burger-inner header-menu-icon-doubleLineHamburger">
+                  <div class="top-bun"></div>
+                  <div class="patty"></div>
+                  <div class="bottom-bun"></div>
+                </div>
+              </div>
+            </button>
+          </div>
+          <div class="header-title-nav-wrapper">
+            <div class="header-title" data-animation-role="header-element">
+              <div class="header-title-logo">
+                <a href="index.html" data-animation-role="header-element">
+                  <img src="img/logo_solid.png" alt="FACO" style="display:block" fetchpriority="high" loading="eager" decoding="async">
+                </a>
+              </div>
+            </div>
+            <div class="header-nav">
+              <div class="header-nav-wrapper">
+                <nav class="header-nav-list">
+                  <div class="header-nav-item">
+                    <a href="about.html" data-animation-role="header-element">
+                      About
+                    </a>
+                  </div>
+                  <div class="header-nav-item header-nav-item--folder header-nav-item--active">
+                    <button class="header-nav-folder-title" data-animation-role="header-element" aria-expanded="false" aria-controls="training" aria-current="true">
+                      <span class="header-nav-folder-title-text">
+                        Training
+                      </span>
+                    </button>
+                    <div class="header-nav-folder-content" id="training">
+                      <div class="header-nav-folder-item">
+                        <a href="hardware.html">
+                          <span class="header-nav-folder-item-content">
+                            Hardware
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item header-nav-folder-item--active">
+                        <a href="software.html" aria-current="page">
+                          <span class="header-nav-folder-item-content">
+                            Software
+                          </span>
+                        </a>
+                      </div>
+                      <div class="header-nav-folder-item">
+                        <a href="learning.html">
+                          <span class="header-nav-folder-item-content">
+                            Learning
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="header-nav-item">
+                    <a href="links.html" data-animation-role="header-element">
+                      Links
+                    </a>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+          <div class="header-actions header-actions--right">
+            <div class="showOnMobile">
+            </div>
+            <div class="showOnDesktop">
+            </div>
+            <div class="header-actions-action header-actions-action--cta" data-animation-role="header-element">
+              <a class="btn sqs-button-element--secondary" href="contact.html">
+                Contact
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="header-menu" data-section-theme="black">
+      <div class="header-menu-bg"></div>
+      <div class="header-menu-nav">
+        <nav class="header-menu-nav-list">
+          <div data-folder="root" class="header-menu-nav-folder">
+            <div class="header-menu-nav-folder-content">
+              <div>
+                <div class="header-menu-nav-item">
+                  <a href="about.html">
+                    <div class="header-menu-nav-item-content">
+                      About
+                    </div>
+                  </a>
+                </div>
+                <div class="header-menu-nav-item header-menu-nav-item--active">
+                  <a data-folder-id="training" href="hardware.html" aria-current="true">
+                    <div class="header-menu-nav-item-content">
+                      <span class="visually-hidden">Folder:</span>
+                      <span class="header-nav-folder-title-text">Training</span>
+                      <span class="header-dropdown-icon header-dropdown-flip" style="margin-left:0.15em;width:1em;height:1em"><svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" stroke-linecap="square" stroke-linejoin="miter" stroke-width="0.5px"><use href="#openArrowHead"></use></svg></span></div>
+                  </a>
+                </div>
+                <div class="header-menu-nav-item">
+                  <a href="links.html">
+                    <div class="header-menu-nav-item-content">
+                      Links
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="header-menu-cta">
+              <a class="btn sqs-button-element--secondary" href="contact.html">
+                Contact
+              </a>
+            </div>
+          </div><div data-folder="training" class="header-menu-nav-folder">
+            <div class="header-menu-nav-folder-content">
+              <div class="header-menu-controls header-menu-nav-item">
+                <a class="header-menu-controls-control header-menu-controls-control--active" data-action="back" href="index.html">
+                  <span class="header-dropdown-icon header-dropdown-flip" style="margin-right:0.15em;width:1em;height:1em"><svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" stroke-linecap="square" stroke-linejoin="miter" stroke-width="0.5px"><use href="#openArrowHead"></use></svg></span><span>Back</span>
+                </a>
+              </div>
+              <div class="header-menu-nav-item">
+                <a href="hardware.html">
+                  <div class="header-menu-nav-item-content">
+                    Hardware
+                  </div>
+                </a>
+              </div>
+              <div class="header-menu-nav-item header-menu-nav-item--active">
+                <a href="software.html" aria-current="page">
+                  <div class="header-menu-nav-item-content">
+                    Software
+                  </div>
+                </a>
+              </div>
+              <div class="header-menu-nav-item">
+                <a href="learning.html">
+                  <div class="header-menu-nav-item-content">
+                    Learning
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="page" role="main">
+    <article class="sections">
+      <section data-section-theme="white" class="page-section full-bleed-section section-height--small content-width--wide horizontal-alignment--center vertical-alignment--middle white" data-sqsp-section="fluid-engine">
+        <div class="section-border">
+          <div class="section-background">
+          </div>
+        </div>
+        <div class="content-wrapper">
+          <div class="content">
+            <div data-fluid-engine="true"><style>.fe-6a88dd8858b3af60ef74059b {
+                --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px);
+                --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 );
+                display: grid;
+                position: relative;
+                grid-area: 1/1/-1/-1;
+                grid-template-rows: repeat(13,minmax(24px, auto));
+                grid-template-columns:
+                minmax(var(--grid-gutter), 1fr)
+                repeat(8, minmax(0, var(--cell-max-width)))
+                minmax(var(--grid-gutter), 1fr);
+                row-gap: 11.0px;
+                column-gap: 11.0px;
+                overflow-x: hidden;
+                overflow-x: clip;
+                }
+                @media (min-width: 768px) {
+                .background-width--inset .fe-6a88dd8858b3af60ef74059b {
+                --inset-padding: calc(var(--sqs-site-gutter) * 2);
+                }
+                .fe-6a88dd8858b3af60ef74059b {
+                --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px);
+                --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (24 - 1)) ) / 24 );
+                --inset-padding: 0vw;
+                --row-height-scaling-factor: 0.0215;
+                --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
+                grid-template-rows: repeat(4,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
+                grid-template-columns:
+                minmax(var(--grid-gutter), 1fr)
+                repeat(24, minmax(0, var(--cell-max-width)))
+                minmax(var(--grid-gutter), 1fr);
+                }
+                }
+                .fe-block-e8f0f094d3c93aad1a86 {
+                grid-area: 2/2/13/10;
+                z-index: 0
+                }
+                .fe-block-e8f0f094d3c93aad1a86 .sqs-block {
+                justify-content: center;
+                }
+                .fe-block-e8f0f094d3c93aad1a86 .sqs-block-alignment-wrapper {
+                align-items: center;
+                }
+                @media (min-width: 768px) {
+                .fe-block-e8f0f094d3c93aad1a86 {
+                grid-area: 1/2/4/20;
+                z-index: 0;
+                }
+                .fe-block-e8f0f094d3c93aad1a86 .sqs-block {
+                justify-content: center;
+                }
+                .fe-block-e8f0f094d3c93aad1a86 .sqs-block-alignment-wrapper {
+                align-items: center;
+                }
+                }</style><div class="fluid-engine fe-6a88dd8858b3af60ef74059b"><div class="fe-block-e8f0f094d3c93aad1a86"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-e8f0f094d3c93aad1a86"><div class="sqs-block-content"><div>
+                        <div class="sqs-html-content"><h1 class="looks-h3" style="white-space:pre-wrap"><span class="sqsrte-text-color--darkAccent">Software:</span> Includes flight simulation programs or modifications used for training. </h1></div>
+                        <style>#block-e8f0f094d3c93aad1a86 {
+                          --stroke-style: none;--stroke-thickness: 6px;
+                          }
+                          #block-e8f0f094d3c93aad1a86 .sqs-html-content {
+                          --tweak-text-block-padding: 6% 6% 6% 6%;
+                          --tweak-text-block-padding: initial;
+                          }
+                          .fe-block-e8f0f094d3c93aad1a86 {
+                          mix-blend-mode: var(--tweak-text-block-blend
+                          );
+                          border-radius: var(--tweak-text-block-radius);
+                          }
+                          .fe-block-e8f0f094d3c93aad1a86 {
+                          --tweak-text-block-radius: 0px 0px 0px 0px;
+                          }
+                          .fe-block-e8f0f094d3c93aad1a86 {
+                          --tweak-text-block-blend
+                          : normal;
+                          }
+                          .fe-block-e8f0f094d3c93aad1a86 {
+                          --blur-value: blur(15px);}</style>
+                        <style></style>
+                      </div>
+                    </div></div></div></div></div>
+          </div>
+        </div>
+      </section>
+      <section data-section-theme="white" class="page-section content-collection full-bleed-section section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle white" data-sqsp-section="portfolio-list">
+        <div class="section-border">
+          <div class="section-background">
+          </div>
+        </div>
+        <div class="content-wrapper">
+          <div class="content">
+            <div class="portfolio-grid-overlay collection-content-wrapper" data-animation-role="section">
+              <a class="grid-item" href="software/sim-task-trainer.html">
+                <div class="grid-image">
+                  <div class="grid-image-inner-wrapper">
+                    <img alt="Sim Task Trainer" src="img/software/sim-task-trainer.png" width="896" height="896" style="display:block;object-position:50% 50%" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <div class="portfolio-overlay"></div>
+                <div class="portfolio-text">
+                  <h3 class="portfolio-title">Sim Task Trainer</h3>
+                </div>
+              </a>
+              <a class="grid-item" href="software/air-superiority-fighter.html">
+                <div class="grid-image">
+                  <div class="grid-image-inner-wrapper">
+                    <img alt="Air Superiority Fighter" src="img/software/air-sup-fighter.jpg" width="930" height="768" style="display:block;object-position:50% 50%" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <div class="portfolio-overlay"></div>
+                <div class="portfolio-text">
+                  <h3 class="portfolio-title">Air Superiority Fighter</h3>
+                </div>
+              </a>
+              <a class="grid-item" href="software/auto-recenter.html">
+                <div class="grid-image">
+                  <div class="grid-image-inner-wrapper">
+                    <img alt="Auto Mouse Recenter" src="img/software/auto-mouse-recenter.png" width="1026" height="1025" style="display:block;object-position:50% 50%" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <div class="portfolio-overlay"></div>
+                <div class="portfolio-text">
+                  <h3 class="portfolio-title">Auto Mouse Recenter</h3>
+                </div>
+              </a>
+              <a class="grid-item" href="software/other.html">
+                <div class="grid-image">
+                  <div class="grid-image-inner-wrapper">
+                    <img alt="Other" src="img/software/viper-mod.jpg" width="2188" height="1802" style="display:block;object-position:50% 50%" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <div class="portfolio-overlay"></div>
+                <div class="portfolio-text">
+                  <h3 class="portfolio-title">Other</h3>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="sections" id="footer-sections">
+    <section data-section-theme="black" class="page-section full-bleed-section section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle" data-sqsp-section="fluid-engine">
+      <div class="section-border">
+        <div class="section-background">
+        </div>
+      </div>
+      <div class="content-wrapper" style="padding-top:calc(0vmax / 10);padding-bottom:calc(0vmax / 10)">
+        <div class="content">
+          <div data-fluid-engine="true"><style>.fe-6a88957a2b85da4e7f93d098 {
+              --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 0.0px);
+              --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (8 - 1)) ) / 8 );
+              display: grid;
+              position: relative;
+              grid-area: 1/1/-1/-1;
+              grid-template-rows: repeat(22,minmax(24px, auto));
+              grid-template-columns:
+              minmax(var(--grid-gutter), 1fr)
+              repeat(8, minmax(0, var(--cell-max-width)))
+              minmax(var(--grid-gutter), 1fr);
+              row-gap: 0.0px;
+              column-gap: 0.0px;
+              overflow-x: hidden;
+              overflow-x: clip;
+              }
+              @media (min-width: 768px) {
+              .background-width--inset .fe-6a88957a2b85da4e7f93d098 {
+              --inset-padding: calc(var(--sqs-site-gutter) * 2);
+              }
+              .fe-6a88957a2b85da4e7f93d098 {
+              --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 0.0px);
+              --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (0.0px * (24 - 1)) ) / 24 );
+              --inset-padding: 0vw;
+              --row-height-scaling-factor: 0.0215;
+              --container-width: min(var(--sqs-site-max-width, 1500px), calc(100vw - var(--sqs-site-gutter, 4vw) * 2 - var(--inset-padding) ));
+              grid-template-rows: repeat(8,minmax(calc(var(--container-width) * var(--row-height-scaling-factor)), auto));
+              grid-template-columns:
+              minmax(var(--grid-gutter), 1fr)
+              repeat(24, minmax(0, var(--cell-max-width)))
+              minmax(var(--grid-gutter), 1fr);
+              }
+              }
+              .fe-block-9e5acb73d4e9a1a26168 {
+              grid-area: 2/2/8/10;
+              z-index: 12
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-9e5acb73d4e9a1a26168 {
+              grid-area: 2/8/7/12;
+              z-index: 12;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-9e5acb73d4e9a1a26168 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-3914ee11ae7b21fea447 {
+              grid-area: 9/2/13/10;
+              z-index: 11
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-3914ee11ae7b21fea447 {
+              grid-area: 2/16/5/20;
+              z-index: 11;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-3914ee11ae7b21fea447 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 {
+              grid-area: 16/5/17/7;
+              z-index: 13
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              @media (min-width: 768px) {
+              .fe-block-yui_3_17_2_1_1787356823949_8946 {
+              grid-area: 2/12/4/16;
+              z-index: 13;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-yui_3_17_2_1_1787356823949_8946 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }
+              .fe-block-cbc0320381f03c693d1e {
+              grid-area: 18/2/22/10;
+              z-index: 12
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-cbc0320381f03c693d1e {
+              grid-area: 5/12/8/16;
+              z-index: 12;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-cbc0320381f03c693d1e .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              }
+              .fe-block-d93278f9d38813ed58bb {
+              grid-area: 21/2/22/10;
+              z-index: 10
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              @media (min-width: 768px) {
+              .fe-block-d93278f9d38813ed58bb {
+              grid-area: 7/2/8/26;
+              z-index: 10;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-d93278f9d38813ed58bb .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }
+              .fe-block-7398f3109dfdcd3827c6 {
+              grid-area: 22/2/23/10;
+              z-index: 8
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block {
+              justify-content: flex-start;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block-alignment-wrapper {
+              align-items: flex-start;
+              }
+              @media (min-width: 768px) {
+              .fe-block-7398f3109dfdcd3827c6 {
+              grid-area: 8/11/9/17;
+              z-index: 8;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block {
+              justify-content: center;
+              }
+              .fe-block-7398f3109dfdcd3827c6 .sqs-block-alignment-wrapper {
+              align-items: center;
+              }
+              }</style><div class="fluid-engine fe-6a88957a2b85da4e7f93d098"><div class="fe-block-9e5acb73d4e9a1a26168"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-9e5acb73d4e9a1a26168"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">Menu</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap"><a href="index.html">Home</a><br><a href="hardware.html">Hardware</a><br><a href="software.html">Software</a><br><a href="learning.html">Learning</a></p></div>
+                      <style>#block-9e5acb73d4e9a1a26168 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-9e5acb73d4e9a1a26168 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-9e5acb73d4e9a1a26168 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-3914ee11ae7b21fea447"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-3914ee11ae7b21fea447"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">About</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap"><a href="about.html">Learn More</a><br><a href="contact.html">Contact</a></p></div>
+                      <style>#block-3914ee11ae7b21fea447 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-3914ee11ae7b21fea447 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-3914ee11ae7b21fea447 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-yui_3_17_2_1_1787356823949_8946"><div class="sqs-block sqs-block-image" data-definition-name="website.components.imageFluid" id="block-yui_3_17_2_1_1787356823949_8946"><div class="sqs-block-content">
+                    <div class="image-block-outer-wrapper design-layout-fluid image-position-center">
+                      <div class="fluid-image-animation-wrapper sqs-image sqs-block-alignment-wrapper" data-animation-role="image">
+                        <div class="fluid-image-container sqs-image-content visitor-mode">
+                          <div class="js-content-mode-element-wrapper js-content-mode-element-system_desktop">
+                            <a class="sqs-block-image-link js-content-mode-element" href="index.html">
+                              <img data-sqsp-image-block-image="" alt="" src="img/logo_solid.png" width="1103" height="300" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                              <div class="fluidImageOverlay"></div>
+                            </a>
+                          </div>
+                          <div class="js-content-mode-element-wrapper js-content-mode-element-system_mobile">
+                            <a class="sqs-block-image-link js-content-mode-element" href="index.html">
+                              <img data-sqsp-image-block-image="" alt="" src="img/logo_solid.png" width="1103" height="300" style="display:block;object-position:var(--image-component-focal-point);object-fit:var(--image-component-object-fit)" loading="lazy" decoding="async">
+                              <div class="fluidImageOverlay"></div>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <style>#block-yui_3_17_2_1_1787356823949_8946 {
+                        --image-component-focal-point: 50% 50%;
+                        --image-component-object-fit: contain;
+                        --image-component-overlay-opacity: 0;
+                        --image-component-overlay-blend-mode: normal;
+                        --image-component-native-aspect-ratio: 1103/300;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .fluid-image-container.visitor-mode {
+                        overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-wrapper {
+                        position: relative;
+                        width: 100%;
+                        height: 100%;
+                        display: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_desktop {
+                        display: block;
+                        }@media screen and (max-width: 767px) {
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_desktop {
+                        display: none;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .js-content-mode-element-system_mobile {
+                        display: block;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 {
+                        --image-component-object-fit: contain;
+                        --image-component-overlay-opacity: 0;
+                        --image-component-overlay-blend-mode: normal;
+                        --image-component-native-aspect-ratio: 1103/300;
+                        --image-block-overlay-color: hsla(var(--black-hsl), 0.76)
+                        ;
+                        }
+                        #block-yui_3_17_2_1_1787356823949_8946 .fluid-image-container.visitor-mode {
+                        overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;
+                        }
+                        }</style>
+                      <style>.fe-block-yui_3_17_2_1_1787356823949_8946 {
+                        --opacity: 100%;
+                        --translate-x: 0px;
+                        --translate-y: 0px;
+                        --rotation: 0deg;
+                        --scale-x: 100%;
+                        --scale-y: 100%;
+                        --skew-x: 0deg;
+                        --skew-y: 0deg;
+                        --origin-x: 50%;
+                        --origin-y: 50%;
+                        --block-transform: none;
+                        opacity: var(--opacity, 1);
+                        transform: var(--block-transform);
+                        transform-origin: var(--origin-x) var(--origin-y);
+                        }</style><style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-cbc0320381f03c693d1e"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-cbc0320381f03c693d1e"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap">Get in Touch</p><p class="sqsrte-small" style="text-align:center;white-space:pre-wrap">contact@facosim.com</p></div>
+                      <style>#block-cbc0320381f03c693d1e {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-cbc0320381f03c693d1e .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-cbc0320381f03c693d1e {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-d93278f9d38813ed58bb"><div class="sqs-block sqs-block-horizontalrule" data-definition-name="website.components.horizontalrule"><div class="sqs-block-content">
+                    <div>
+                      <hr>
+                      <style></style>
+                    </div>
+                  </div></div></div><div class="fe-block-7398f3109dfdcd3827c6"><div class="sqs-block sqs-block-html" data-definition-name="website.components.html" id="block-7398f3109dfdcd3827c6"><div class="sqs-block-content"><div>
+                      <div class="sqs-html-content"><p style="text-align:center;white-space:pre-wrap" class="sqsrte-small">©2026 - FACO SIMULATIONS, LLC · <a href="/attribution" style="color:inherit">Credits and licenses</a></p></div>
+                      <style>#block-7398f3109dfdcd3827c6 {
+                        --stroke-style: none;--stroke-thickness: 6px;
+                        }
+                        #block-7398f3109dfdcd3827c6 .sqs-html-content {
+                        --tweak-text-block-padding: 6% 6% 6% 6%;
+                        --tweak-text-block-padding: initial;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        mix-blend-mode: var(--tweak-text-block-blend
+                        );
+                        border-radius: var(--tweak-text-block-radius);
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --tweak-text-block-radius: 0px 0px 0px 0px;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --tweak-text-block-blend
+                        : normal;
+                        }
+                        .fe-block-7398f3109dfdcd3827c6 {
+                        --blur-value: blur(15px);}</style>
+                      <style></style>
+                    </div>
+                  </div></div></div></div></div>
+        </div>
+      </div>
+    </section>
+  </footer>
+</div>
+<script src="js/site.js"></script><script src="js/navigation-enhancements.js"></script>
+</body></html>

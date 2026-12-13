@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en" data-theme-no-button>
+<head>
+<meta charset="utf-8">
+<script src="../js/theme.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight Instruments: VOR, TACAN and ILS Practice | FACO</title>
+<meta name="description" content="Fly real US VORs, TACANs, NDBs and ILS approaches on a top-down map and watch what the six-pack, a G1000-style glass cockpit, a T-6A panel or a head-up display shows.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://facosim.com/brief/instruments.html">
+<meta property="og:site_name" content="FACO">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flight Instruments: VOR, TACAN and ILS Practice | FACO">
+<meta property="og:description" content="Fly real US VORs, TACANs, NDBs and ILS approaches on a top-down map and watch what the six-pack, a G1000-style glass cockpit, a T-6A panel or a head-up display shows.">
+<meta property="og:url" content="https://facosim.com/brief/instruments.html">
+<meta property="og:image" content="https://facosim.com/img/icon_instruments.jpg">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="1500">
+<meta property="og:image:alt" content="Flight Instruments showing six round gauges beside a top-down navigation map.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Flight Instruments: VOR, TACAN and ILS Practice | FACO">
+<meta name="twitter:description" content="Fly real US VORs, TACANs, NDBs and ILS approaches on a top-down map and watch what the six-pack, a G1000-style glass cockpit, a T-6A panel or a head-up display shows.">
+<meta name="twitter:image" content="https://facosim.com/img/icon_instruments.jpg">
+<meta name="twitter:image:alt" content="Flight Instruments showing six round gauges beside a top-down navigation map.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://facosim.com/#organization","name":"FACO Simulations, LLC","alternateName":"FACO","url":"https://facosim.com/","logo":{"@type":"ImageObject","url":"https://facosim.com/img/logo_solid.png","width":1103,"height":300},"email":"contact@facosim.com","slogan":"Creative ideas today for the pilots of tomorrow."},{"@type":"WebSite","@id":"https://facosim.com/#website","url":"https://facosim.com/","name":"FACO","alternateName":"FACO Simulations","inLanguage":"en-US","publisher":{"@id":"https://facosim.com/#organization"}},{"@type":"WebPage","@id":"https://facosim.com/brief/instruments.html#webpage","url":"https://facosim.com/brief/instruments.html","name":"Flight Instruments","description":"Fly real US VORs, TACANs, NDBs and ILS approaches on a top-down map and watch what the six-pack, a G1000-style glass cockpit, a T-6A panel or a head-up display shows.","inLanguage":"en-US","isPartOf":{"@id":"https://facosim.com/#website"},"publisher":{"@id":"https://facosim.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://facosim.com/img/icon_instruments.jpg"},"mainEntity":{"@id":"https://facosim.com/brief/instruments.html#app"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://facosim.com/"},{"@type":"ListItem","position":2,"name":"Learning","item":"https://facosim.com/learning"},{"@type":"ListItem","position":3,"name":"Flight Instruments","item":"https://facosim.com/brief/instruments.html"}]},{"@type":"WebApplication","@id":"https://facosim.com/brief/instruments.html#app","name":"Flight Instruments","url":"https://facosim.com/brief/instruments.html","description":"Fly real US VORs, TACANs, NDBs and ILS approaches on a top-down map and watch what the six-pack, a G1000-style glass cockpit, a T-6A panel or a head-up display shows.","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and WebGL.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"en","image":"https://facosim.com/img/icon_instruments.jpg","featureList":["Six-pack, G1000-style glass cockpit, T-6A panel and head-up display","Cessna 172, T-6A Texan II, F-16 and Boeing 737 performance models","Real US VOR, TACAN, NDB and ILS data from FAA sources","Autopilot with heading, altitude, navigation and approach modes","Joystick and throttle controls","Works offline after the first visit"],"publisher":{"@id":"https://facosim.com/#organization"}}]}</script>
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#111821">
+<link rel="apple-touch-icon" href="../img/icon-192.png">
+<style>
+  :root {
+    --bg: #0a0e13; --bar: #111821; --panel: #121a24; --line: #233244; --text: #c9d4df; --dim: #7d8a96;
+    --accent: #4da3ff; --warn: #ffb547; --on: #1d3a5a; --head: #8fb3d1; --line-hover: #3a5470; --on-text: #e6f1ff;
+    --field: #0d141c; --btn: #18222e; --btn-hover: #1c2938; --strong: #e6edf3; --out: #26e05a;
+    --hit: #2a5a8c; --primary: #1f4f80; --tip-bg: rgba(13,20,28,.96); --float-bg: rgba(18,26,36,.94);
+    --float-bg2: rgba(18,26,36,.96); --hub-bg: rgba(10,14,19,.8);
+    color-scheme: dark;
+  }
+  html[data-theme="light"] {
+    --bg: #eef1f5; --bar: #ffffff; --panel: #ffffff; --line: #cfd8e2; --text: #27313b; --dim: #5f6b77;
+    --accent: #1a73d1; --warn: #b86a00; --on: #dcebfb; --head: #2f5f8a; --line-hover: #9fb3c8; --on-text: #0d3c6b;
+    --field: #f7f9fb; --btn: #f1f4f7; --btn-hover: #e3eaf1; --strong: #10171e; --out: #13853a;
+    --hit: #b9d6f5; --primary: #cfe3fa; --tip-bg: rgba(255,255,255,.97); --float-bg: rgba(255,255,255,.95);
+    --float-bg2: rgba(255,255,255,.97); --hub-bg: rgba(244,246,249,.9);
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font: 13px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
+  .mono { font-family: Menlo, Consolas, monospace; }
+
+  #bar { position: fixed; top: 0; left: 0; right: 0; min-height: 48px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; row-gap: 5px; padding: 6px 10px;
+    background: var(--bar); border-bottom: 1px solid var(--line); z-index: 10; white-space: nowrap; }
+  #bar h1 { font: 600 13px Menlo, Consolas, monospace; letter-spacing: .08em; color: var(--head); margin: 0 6px 0 0; }
+  #btn-home { display: inline-flex; align-items: center; height: 30px; padding: 0 10px; margin-right: 6px; border: 1px solid var(--line);
+    border-radius: 6px; background: var(--btn); color: var(--text); text-decoration: none; }
+  #btn-home:hover { border-color: var(--line-hover); background: var(--btn-hover); }
+  #bar > * { flex: none; }
+  .spacer { flex: 1 1 auto; }
+  .grp { display: flex; align-items: center; gap: 4px; }
+  .sep { width: 1px; height: 26px; background: var(--line); margin: 0 4px; }
+  button, select { font: inherit; color: var(--text); background: var(--btn); border: 1px solid var(--line);
+    border-radius: 6px; height: 30px; padding: 0 8px; cursor: pointer; }
+  button:hover:not(:disabled), select:hover { border-color: var(--line-hover); background: var(--btn-hover); }
+  button.on { background: var(--on); border-color: var(--accent); color: var(--on-text); }
+  button.icon { width: 34px; padding: 0; font-size: 15px; }
+  #scn { max-width: 300px; }
+  #btn-play { min-width: 86px; }
+  .seg { display: inline-flex; }
+  .seg button { height: 30px; padding: 0 10px; border-radius: 0; margin-left: -1px; }
+  .seg button:first-child { border-radius: 6px 0 0 6px; margin-left: 0; }
+  .seg button:last-child { border-radius: 0 6px 6px 0; }
+
+  #game { position: fixed; top: 48px; left: 0; right: 0; bottom: 84px; }
+  #game canvas { display: block; touch-action: none; }
+
+  #ctl { --pad: 104px; position: fixed; left: 0; right: 0; bottom: 28px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; row-gap: 6px; padding: 6px 10px;
+    background: var(--bar); border-top: 1px solid var(--line); z-index: 10; white-space: nowrap; }
+  #ctl > * { flex: none; }
+  .ctl-h { color: var(--head); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin-right: 2px; }
+  .deck { display: flex; align-items: center; gap: 12px; padding-right: 14px; margin-right: 4px; border-right: 1px solid var(--line); }
+  .stick, .lever { height: var(--pad); touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; cursor: grab; }
+  .stick { width: var(--pad); }
+  .lever { width: calc(var(--pad) * .467); border-radius: 12px; }
+  .stick.active, .lever.active { cursor: grabbing; }
+  .stick svg, .lever svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .lever:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .s-plate, .l-plate { fill: var(--field); stroke: var(--line); stroke-width: 1.5; }
+  .s-screw { fill: var(--line-hover); }
+  .s-gate { fill: var(--bg); stroke: var(--line-hover); stroke-width: 1.5; }
+  .stick.active .s-gate, .lever.active .l-slot { stroke: var(--accent); }
+  .s-cross { fill: none; stroke: var(--line); stroke-width: 1; }
+  .s-lab, .l-lab { fill: var(--dim); font: 600 9px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; letter-spacing: .05em; text-anchor: middle; pointer-events: none; }
+  .l-lab { font-size: 7.5px; }
+  .s-boot { fill: var(--btn); stroke: var(--line-hover); stroke-width: 1.5; }
+  .s-shade { fill: #000; opacity: .34; }
+  .s-shaft { stroke: #66717d; stroke-width: 9; stroke-linecap: round; }
+  .s-shaft-hi { stroke: #bcc5ce; stroke-width: 4; stroke-linecap: round; }
+  .l-tick { fill: none; stroke: var(--dim); stroke-width: 1; opacity: .7; }
+  .l-slot { fill: var(--bg); stroke: var(--line-hover); stroke-width: 1.5; }
+  .l-fill { fill: var(--accent); opacity: .85; }
+  .l-body { fill: url(#fi-grip); stroke: var(--line-hover); stroke-width: 1.5; }
+  .l-groove { fill: none; stroke: rgba(255,255,255,.24); stroke-width: 1.2; stroke-linecap: round; }
+  .l-mark { fill: none; stroke: var(--accent); stroke-width: 2.6; stroke-linecap: round; }
+  .deck-ro { display: grid; grid-template-columns: auto auto; gap: 3px 10px; align-items: baseline; }
+  .deck-ro .k { color: var(--dim); font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+  .deck-ro .v { font-size: 12px; min-width: 52px; }
+  .deck-btns { display: flex; flex-direction: column; gap: 6px; }
+  .deck-btns button { min-width: 62px; }
+  #ctl > .ctl-col { display: flex; flex-direction: column; justify-content: center; gap: 8px; flex: 1 1 380px; min-width: 0; }
+  .ctl-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; row-gap: 6px; }
+  .ctl-row > * { flex: none; }
+  .ctl-row .ctl-h { min-width: 66px; }
+  .knobbox { display: flex; align-items: center; gap: 6px; }
+  .knobbox .v { font-family: Menlo, Consolas, monospace; font-size: 12.5px; min-width: 42px; text-align: center; }
+  .knob { width: 40px; height: 40px; border-radius: 50%; cursor: ew-resize; touch-action: none; -webkit-user-select: none; user-select: none; }
+  .knob.active { cursor: grabbing; }
+  .knob:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .knob svg { display: block; width: 100%; height: 100%; }
+  .k-ring { fill: var(--field); stroke: var(--line-hover); stroke-width: 1.5; }
+  .knob.active .k-ring { stroke: var(--accent); }
+  .k-body { stroke: rgba(0,0,0,.5); stroke-width: 1; }
+  .k-grip { fill: none; stroke: rgba(255,255,255,.28); stroke-width: 1.4; stroke-linecap: round; }
+  .k-mark { fill: none; stroke: var(--warn); stroke-width: 3; stroke-linecap: round; }
+  .ap { font-weight: 600; letter-spacing: .04em; min-width: 50px; }
+  .freq { width: 62px; height: 30px; background: var(--field); color: var(--out); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px;
+    font: 12.5px Menlo, Consolas, monospace; text-align: center; }
+  .freq:focus { outline: none; border-color: var(--accent); }
+  .radio { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+  .radio small { font-size: 9.5px; color: var(--dim); letter-spacing: .05em; line-height: 1; }
+  #r-tune { max-width: 150px; }
+  #apt { width: 64px; height: 30px; background: var(--field); color: var(--strong); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px;
+    font: 600 12.5px Menlo, Consolas, monospace; text-transform: uppercase; text-align: center; }
+  #apt:focus { outline: none; border-color: var(--accent); }
+  #app { max-width: 170px; }
+
+  #status { position: fixed; left: 0; right: 0; bottom: 0; height: 28px; display: flex; align-items: center; gap: 16px;
+    padding: 0 12px; background: var(--bar); border-top: 1px solid var(--line); color: var(--dim); font-size: 12px; z-index: 10; white-space: nowrap; }
+  #st-mode { color: var(--strong); flex: none; max-width: 48%; overflow: hidden; text-overflow: ellipsis; }
+  #st-data { font-family: Menlo, Consolas, monospace; font-size: 11.5px; flex: none; }
+  #st-brief { flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; text-align: right; }
+  #scale { display: flex; align-items: center; gap: 6px; flex: none; }
+  #scale-bar { height: 6px; border: 1px solid var(--head); border-top: 0; }
+
+  #tip { position: fixed; display: none; z-index: 15; pointer-events: none; background: var(--tip-bg); border: 1px solid var(--line-hover);
+    border-radius: 6px; padding: 6px 9px; font-size: 12px; line-height: 1.45; max-width: 320px; }
+  #tip b { color: var(--on-text); font-weight: 600; }
+  #tip .dim { color: var(--dim); font-size: 11px; }
+  #quick { position: fixed; display: none; z-index: 16; width: 260px; user-select: none; -webkit-user-select: none; }
+  #quick.open { display: block; animation: q-in .12s ease-out; }
+  @keyframes q-in { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+  #quick svg { display: block; filter: drop-shadow(0 4px 14px rgba(0,0,0,.55)); }
+  #quick .wedge { cursor: pointer; outline: none; }
+  #quick .wedge path { fill: var(--float-bg); stroke: var(--line-hover); stroke-width: 1; transition: fill .08s; }
+  #quick .wedge:hover path, #quick .wedge:focus-visible path { fill: var(--on); stroke: var(--accent); }
+  #quick .wedge.hit path { fill: var(--hit); }
+  #quick text { fill: var(--text); font: 600 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; text-anchor: middle; pointer-events: none; }
+  #quick text.v { fill: var(--head); font: 11px Menlo, Consolas, monospace; }
+  #quick .hub { fill: var(--hub-bg); stroke: var(--line-hover); }
+  #quick text.ro { fill: var(--dim); font: 11px Menlo, Consolas, monospace; }
+  #quick text.ro.held { fill: var(--accent); }
+  #quick .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin-top: 4px; }
+  #quick .pills button { height: 26px; padding: 0 9px; border-radius: 13px; font-size: 12px; background: var(--float-bg2); }
+  body.touch #quick .pills button { height: 36px; border-radius: 18px; padding: 0 12px; }
+
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,.55); display: none; align-items: center; justify-content: center; z-index: 20; }
+  .modal.open { display: flex; }
+  .dialog { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; width: min(680px, calc(100% - 32px));
+    max-height: calc(100% - 40px); overflow: auto; }
+  .dialog h2 { margin: 0 0 12px; font-size: 15px; }
+  .dialog h3 { margin: 16px 0 6px; font-size: 12px; color: var(--head); text-transform: uppercase; letter-spacing: .06em; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+  .grid2 label { display: block; color: var(--dim); font-size: 12px; margin-bottom: 3px; }
+  .check { display: flex; align-items: center; gap: 8px; color: var(--text) !important; font-size: 13px !important; }
+  .check + .check { margin-top: 8px; }
+  input[type=number] { width: 100%; height: 28px; background: var(--field); color: var(--text); border: 1px solid var(--line); border-radius: 5px; padding: 0 7px; font: inherit; }
+  .dialog .actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+  .primary { background: var(--primary); border-color: var(--accent); }
+  .note { font-size: 11.5px; color: var(--dim); margin-top: 8px; }
+  #help ul { margin: 0; padding-left: 18px; }
+  #help li { margin: 4px 0; }
+  kbd { font: 11px Menlo, Consolas, monospace; background: var(--field); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+
+  body.touch { touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+  body.touch #bar, body.touch #ctl { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+  body.touch #bar::-webkit-scrollbar, body.touch #ctl::-webkit-scrollbar { display: none; }
+  body.touch button, body.touch select { height: 40px; font-size: 14px; padding: 0 12px; }
+  body.touch .seg button { height: 40px; }
+  body.touch button.icon { width: 42px; padding: 0; }
+  body.touch #btn-home { height: 40px; font-size: 14px; padding: 0 12px; }
+  body.touch input[type=checkbox] { width: 22px; height: 22px; }
+  body.touch #ctl { --pad: 108px; }
+  body.touch .knob { width: 46px; height: 46px; }
+  body.touch #ctl > .ctl-col { flex: none; }
+  body.touch .ctl-row { flex-wrap: nowrap; }
+  body.touch input[type=number] { height: 40px; font-size: 16px; }
+  body.touch .freq, body.touch #apt { height: 40px; font-size: 16px; width: 76px; }
+  body.map-gesture #bar, body.map-gesture #ctl, body.map-gesture #status { pointer-events: none; }
+
+  @media (max-width: 720px) {
+    #bar, #ctl { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+    #bar::-webkit-scrollbar, #ctl::-webkit-scrollbar { display: none; }
+    #bar h1, #st-brief, #scale, .zoom-step { display: none; }
+    #scn { max-width: 170px; }
+    .radio small { display: none; }
+    #st-mode { max-width: none; }
+    #ctl > .ctl-col { flex: none; }
+    .ctl-row { flex-wrap: nowrap; }
+    .grid2 { grid-template-columns: 1fr; }
+  }
+  @media (max-height: 700px) { #ctl, body.touch #ctl { --pad: 92px; } }
+  @media (max-height: 520px) {
+    #ctl, body.touch #ctl { --pad: 80px; }
+    #ctl { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+    #ctl::-webkit-scrollbar { display: none; }
+    #ctl > .ctl-col { flex: none; flex-direction: row; align-items: center; gap: 16px; }
+    .ctl-row { flex-wrap: nowrap; }
+    .radio small { display: none; }
+    .deck-btns button, body.touch .deck-btns button { height: 36px; }
+  }
+  @media (max-height: 480px) { #status { display: none; } #ctl { bottom: 0; } }
+</style>
+</head>
+<body>
+<noscript>
+<div style="position:fixed;top:64px;left:16px;right:16px;z-index:100;max-width:640px;margin:0 auto;padding:14px 16px;background:#121a24;color:#c9d4df;border:1px solid #233244;border-radius:8px;font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+<strong>Flight Instruments needs JavaScript.</strong>
+<p style="margin:8px 0 0">It flies a simulated aircraft over real US VOR, TACAN, NDB and ILS data from FAA sources and shows what a six-pack, a G1000-style glass cockpit, a T-6A panel or a head-up display would show for a Cessna 172, T-6A, F-16 or Boeing 737. Turn on JavaScript in your browser to use it, or <a href="../index.html" style="color:#8fb3d1">go back to FACO</a>.</p>
+</div>
+</noscript>
+
+<div id="bar">
+  <a id="btn-home" href="../index.html" title="Back to the FACO website">← Back to FACO</a>
+  <h1>FLIGHT INSTRUMENTS</h1>
+  <div class="grp" title="Home airport and approach: the map, the scenarios and the magnetic variation are set around it">
+    <input id="apt" list="apt-list" maxlength="4" spellcheck="false" autocomplete="off" aria-label="Home airport">
+    <datalist id="apt-list"></datalist>
+    <select id="app" aria-label="Approach"></select>
+  </div>
+  <div class="sep"></div>
+  <div class="grp">
+    <select id="ac-sel" aria-label="Aircraft" title="Aircraft: its speeds, climb, turn and power are simulated. Changing it restarts the scenario."></select>
+    <select id="scn" title="Pick a scenario for the autopilot to fly, or fly it yourself">
+      <option value="free">Free flight</option>
+    </select>
+    <button id="btn-play" title="Pause or resume (Space)">❚❚ Pause</button>
+    <button id="btn-restart" title="Restart the scenario from its start">↺ Restart</button>
+    <div class="seg" title="Simulation speed">
+      <button data-speed="1" class="on">1×</button><button data-speed="2">2×</button><button data-speed="4">4×</button>
+    </div>
+  </div>
+  <div class="sep"></div>
+  <div class="grp">
+    <button id="btn-follow" class="on" title="Keep the aircraft centered on the map (F)">Follow</button>
+    <button id="btn-zout" class="icon zoom-step" title="Zoom out">−</button>
+    <button id="btn-fit" title="Fit the aircraft, the home airport and the tuned stations (0)">Fit</button>
+    <button id="btn-zin" class="icon zoom-step" title="Zoom in">+</button>
+  </div>
+  <div class="sep"></div>
+  <select id="panel-sel" aria-label="Instrument panel" title="Instrument panel: analog six-pack, G1000-style glass cockpit, T-6A or head-up display (G steps to the next)">
+    <option value="analog">Six-pack</option>
+    <option value="glass">Glass</option>
+    <option value="t6a">T-6A</option>
+    <option value="hud">Head-Up Display</option>
+  </select>
+  <div class="spacer"></div>
+  <button id="btn-touch" title="Touchscreen mode: finger-sized buttons and a bigger joystick">Touch</button>
+  <button id="btn-help" class="icon" title="Controls and what the instruments show (?)">?</button>
+  <button id="btn-settings" class="icon" title="Wind and other settings">⚙</button>
+</div>
+
+<div id="game"></div>
+<div id="tip"></div>
+<div id="quick" role="menu" aria-label="Quick aircraft menu">
+  <div class="ring"></div>
+  <div class="pills">
+    <button data-q="level" title="Wings level on the current heading and hold the current altitude">Level off</button>
+    <button data-q="rev" title="Turn 180° at standard rate">Turn 180°</button>
+    <button data-q="spd" id="q-spd" title="Hold the current airspeed with power">Hold speed</button>
+    <button data-q="hand" title="Autopilot off, wings level: you fly with the joystick or keys">Hand-fly</button>
+    <button data-q="move" title="Your next drag on the aircraft moves it (same as Shift+drag)">Move</button>
+  </div>
+</div>
+
+<div id="ctl">
+  <div class="deck">
+    <div id="stick" class="stick" role="group" aria-label="Joystick" title="Joystick: drag left or right to bank, up or down to pitch (← → ↑ ↓). It stays where you leave it; Recenter brings it back to the middle."></div>
+    <div id="throttle" class="lever" role="slider" tabindex="0" aria-label="Power" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" title="Throttle: drag up for more power, down for less (W / S)"></div>
+    <div class="deck-ro">
+      <span class="k">Bank</span><span class="v mono" id="c-bank-v"></span>
+      <span class="k">Pitch</span><span class="v mono" id="c-pitch-v"></span>
+      <span class="k">Power</span><span class="v mono" id="c-power-v"></span>
+    </div>
+    <div class="deck-btns">
+      <button id="c-level" title="Wings level (L)">Level</button>
+      <button id="c-recenter" title="Put the joystick back in the middle: wings level and level-flight pitch">Recenter</button>
+    </div>
+  </div>
+  <div class="ctl-col">
+    <div class="ctl-row">
+      <span class="ctl-h">Autopilot</span>
+      <div class="knobbox" title="Heading bug: drag the knob left or right, or scroll the mouse wheel over it (Shift for tens; , and . keys)"><div id="bug-knob" class="knob" role="slider" tabindex="0" aria-label="Heading bug" aria-valuemin="0" aria-valuemax="359"></div><span class="v" id="bug-v"></span></div>
+      <button id="ap-hdg" class="ap" title="Fly the heading bug (H)">HDG</button>
+      <button id="ap-alt" class="ap" title="Hold the current altitude (A)">ALT</button>
+    </div>
+    <div class="ctl-row">
+      <span class="ctl-h">Nav</span>
+      <div class="seg" title="What drives the nav indicator: the NAV1 radio (VOR or ILS) or the TACAN receiver (V)"><button data-src="NAV" class="on">NAV1</button><button data-src="TCN">TCN</button></div>
+      <label class="radio"><input id="r-nav" class="freq" inputmode="decimal" spellcheck="false" title="NAV1 frequency in MHz, 108.00 to 117.95: VOR, localizer, and the DME paired with them"><small>NAV1 MHz</small></label>
+      <label class="radio"><input id="r-nav2" class="freq" inputmode="decimal" spellcheck="false" title="NAV2 frequency in MHz, 108.00 to 117.95. It gives distance (DME) only: tune an ILS here and the T-6A panel can show its DME while NAV1 flies the approach. Clear it to turn it off."><small>NAV2 MHz</small></label>
+      <label class="radio"><input id="r-tcn" class="freq" spellcheck="false" title="TACAN channel, 1X to 126Y: azimuth and DME from a TACAN or VORTAC"><small>TACAN CH</small></label>
+      <label class="radio"><input id="r-adf" class="freq" inputmode="numeric" spellcheck="false" title="ADF frequency in kHz, 190 to 1750: the NDB the ADF needle points at"><small>ADF kHz</small></label>
+      <select id="r-tune" title="Tune a station near the aircraft"><option value="">Tune nearby…</option></select>
+      <div class="knobbox" title="Course (OBS): drag the knob left or right, or scroll the mouse wheel over it (Shift for tens; [ and ] keys)"><div id="obs-knob" class="knob" role="slider" tabindex="0" aria-label="Course" aria-valuemin="0" aria-valuemax="359"></div><span class="v" id="obs-v"></span></div>
+      <button id="ap-nav" class="ap" title="Track the selected course: the OBS radial, or the localizer and glideslope (N)">NAV</button>
+      <button id="ap-appr" class="ap" title="Fly the ILS approach: hold this altitude, track the localizer, capture the glideslope and descend on it down to the decision altitude (P)">APPR</button>
+    </div>
+  </div>
+</div>
+
+<div id="status">
+  <span id="st-mode"></span>
+  <span id="st-data"></span>
+  <span id="st-brief"></span>
+  <span id="scale"><span id="scale-bar"></span><span id="scale-label" class="mono"></span></span>
+</div>
+
+<div id="settings" class="modal">
+  <div class="dialog">
+    <h2>Settings</h2>
+    <h3>Wind</h3>
+    <div class="grid2">
+      <div><label>From (degrees true)</label><input id="set-wdir" type="number" min="0" max="360" step="10"></div>
+      <div><label>Speed (knots)</label><input id="set-wkt" type="number" min="0" max="60" step="5"></div>
+    </div>
+    <p class="note">With wind the dashed blue line from the aircraft is its ground track and the yellow line is its heading. The crosswind scenario sets its own wind.</p>
+    <h3>Appearance</h3>
+    <div class="grid2">
+      <div><label for="set-theme">Theme</label><select style="width:100%" id="set-theme" aria-label="Colour theme"><option value="dark">Dark</option><option value="light">Light</option></select></div>
+      <div class="note" style="margin:0">Light or dark for the map and controls. The instruments keep their real colours. The choice is shared with the rest of the FACO site.</div>
+    </div>
+    <h3>Input</h3>
+    <label class="check"><input id="set-touch" type="checkbox"> Touchscreen mode</label>
+    <label class="check"><input id="set-invert" type="checkbox"> Pull back to climb, like a real stick (turn off to push the joystick up to climb)</label>
+    <div class="actions"><button id="set-cancel">Cancel</button><button id="set-apply" class="primary">Apply</button></div>
+  </div>
+</div>
+
+<div id="help" class="modal">
+  <div class="dialog">
+    <h2>Flight Instruments</h2>
+    <p class="note" style="color:var(--text)">The map shows the aircraft over a real US area: the airports with instrument approaches, their localizers, and the VORs, VORTACs, TACANs, DMEs and NDBs around them, from FAA data. Pick a home <b>airport</b> (type its code, such as KDAB or KOSH) and an <b>approach</b> at the top; the scenarios are built around it and its nearest VOR, TACAN and NDB. The panel shows what the pilot sees. Pick a <b>scenario</b> and the autopilot flies it; touch any control and you have the aircraft.</p>
+    <h3>Controls</h3>
+    <ul>
+      <li><b>Fly:</b> drag the red joystick: left or right banks, push up to lower the nose and pull down to raise it, like a real stick (<b>Settings</b> can swap that), and the further you push, the more you get. It stays where you leave it, so a turn or climb carries on after you let go. <b>Recenter</b> puts it back in the middle (wings level and level-flight pitch) and <b>Level</b> levels only the wings. The throttle lever beside it sets the power and stays where you put it. The keys work too: <kbd>←</kbd> <kbd>→</kbd> bank, <kbd>↑</kbd> <kbd>↓</kbd> pitch, <kbd>W</kbd> <kbd>S</kbd> power, <kbd>L</kbd> wings level, with <kbd>Shift</kbd> for finer steps. While the autopilot flies, the stick and lever move on their own to show what it is commanding.</li>
+      <li><b>Steer with the mouse:</b> press on the aircraft and drag left or right. That picks a new heading (5° for every 10 px, <kbd>Shift</kbd> for 1° steps) and the aircraft rolls into a standard-rate turn (3° a second) to fly it. The blue line ahead shows the planned path, and dragging does not change the climb. To climb or descend, drag the cross lines across the middle of that path, the way Briefing Lines sets climb by dragging its ticks: up climbs and down descends, 100 ft for every 4 px, at 500 fpm. One line is level, two a gentle climb or descent, three a steep one, growing to climb and shrinking to descend. Both use the heading bug and the HDG and ALT holds, so the instruments show where you are going; let go and the aircraft finishes the turn and levels off by itself. Drag again mid-turn to add to it.</li>
+      <li><b>Quick menu:</b> right-click the aircraft (press and hold on a touchscreen) for a ring of quick changes laid out like the drag: climb or descend 500 ft, turn 30° or 90° either way, and 10 kt faster or slower (which holds the speed with power). Clicks add up, and <kbd>Shift</kbd>+click doubles a step. The middle shows the heading, altitude and speed, blue where they are being held. Below it: <b>Level off</b>, <b>Turn 180°</b>, <b>Hold speed</b>, <b>Hand-fly</b> (autopilot off) and <b>Move</b>. Click outside or press <kbd>Esc</kbd> to close.</li>
+      <li><b>Map:</b> <kbd>Shift</kbd>+drag the aircraft (or <b>Move</b> in the quick menu) to move it, and click it once to select it: a yellow line with a dot at its end appears ahead of it, and dragging the dot points the nose (<kbd>Shift</kbd> snaps to 15°). The selected aircraft also shows its path and cross lines. Click empty map or press <kbd>Esc</kbd> to deselect. Drag empty map to pan, wheel or pinch to zoom, <b>Follow</b> (<kbd>F</kbd>) keeps the aircraft centered, <b>Fit</b> (<kbd>0</kbd>) shows everything.</li>
+      <li><b>Autopilot:</b> set the heading bug by dragging its knob left or right, or scrolling the mouse wheel over it (<kbd>,</kbd> <kbd>.</kbd> work too, and <kbd>Shift</kbd> steps by 10) and press <b>HDG</b> (<kbd>H</kbd>) to fly it; <b>ALT</b> (<kbd>A</kbd>) holds the current altitude; <b>NAV</b> (<kbd>N</kbd>) tracks the OBS course through the VOR, or the localizer and glideslope with the ILS selected. <b>APPR</b> (<kbd>P</kbd>) flies an ILS approach by itself: with the ILS tuned on NAV1 it holds the current altitude, tracks the localizer, captures the glideslope and follows it down, then disconnects at the decision altitude so you can land or go around. Moving the joystick sideways releases HDG and NAV, moving it up or down releases ALT, and moving the throttle releases the speed hold.</li>
+      <li><b>Radios:</b> <b>NAV2</b> is a second radio that gives DME only: tune the ILS (or a VOR/DME) on it and, with an ILS on NAV1, the T-6A panel shows that DME instead of the ILS's own; otherwise it does nothing on the T-6A panel, and the head-up display lists it. Type a frequency in <b>NAV1</b> (a VOR such as 112.60, or a localizer such as 109.70), a channel in <b>TACAN</b> (such as 73X), or a kHz in <b>ADF</b>, or pick a station from <b>Tune nearby</b>. <b>NAV1</b> or <b>TCN</b> (<kbd>V</kbd>) picks which one drives the nav indicator; the course knob (drag it, scroll over it, or use <kbd>[</kbd> <kbd>]</kbd>) turns the OBS. On the map the tuned station's compass rose is turned to its magnetic north, the selected course is the dashed blue line and the thin orange line is the radial you are on.</li>
+      <li><b>What each station gives:</b> a VOR gives a radial; VOR/DME and VORTAC add DME on NAV1. The aircraft has a military TACAN receiver, so a TACAN or VORTAC gives a radial and DME by channel. A standalone TACAN tuned on NAV1 (its paired VHF frequency) gives DME only, as in a civil aircraft. A DME gives distance only. An ILS gives the localizer and glideslope, and DME where the approach has it. An NDB gives a bearing on the ADF. A station only comes in within its published service volume (25 to 130 nm by class and height) and radio line of sight; out of range the flag shows.</li>
+      <li><b>Magnetic:</b> headings, courses, radials and bearings are magnetic, like in the airplane. Each VOR's radials use that station's own variation, so they can differ by a few degrees from the area's. The wind is in degrees true, like a winds-aloft forecast.</li>
+      <li><b>Panel:</b> the drop-down at the top (or <kbd>G</kbd> to step to the next) picks the instrument panel: <b>Six-pack</b> analog gauges, a <b>Glass</b> G1000-style cockpit, a <b>T-6A</b> trainer panel or a <b>Head-Up Display</b>. They all show the same aircraft, so you can switch mid-flight and compare. Your choice is remembered, and the address bar follows it, so a link ending in <code>#t6a</code>, <code>#hud</code>, <code>#glass</code> or <code>#sixpack</code> opens that panel.</li>
+      <li><b>Aircraft:</b> the drop-down at the top picks what you fly: <b>Cessna 172</b> (stalls near 48 kt, tops out near 125 kt, climbs about 950 ft/min at sea level, ceiling about 14,000 ft), <b>T-6A Texan II</b> (never exceed 316 kt, about 2,900 ft/min, ceiling about 31,000 ft), <b>F-16</b> (up to 800 kt, climbs at tens of thousands of ft/min, afterburner above 85% throttle, ceiling about 55,000 ft) or <b>Boeing 737</b> (never exceed 340 kt or Mach .82, about 3,700 ft/min, ceiling about 41,000 ft). Each has its own stall and never-exceed speeds, thrust that fades with altitude, turn and roll rates, pitch limits and drag; below its approach speed a larger aircraft is assumed to have gear and flaps out. Changing aircraft restarts the scenario, which then uses speeds that suit the aircraft, and the airspeed dial and speed marks follow it. Figures are approximate and for training only.</li>
+      <li><b>Scenarios:</b> <b>Play</b> (<kbd>Space</kbd>) pauses and resumes, <b>↺ Restart</b> starts the scenario over, 1× 2× 4× sets the speed. The status bar says what the autopilot is doing.</li>
+    </ul>
+    <h3>The instruments</h3>
+    <ul>
+      <li><b>Airspeed:</b> indicated airspeed in knots. White arc: flap range. Green: normal. Yellow: smooth air only. Red line: never exceed.</li>
+      <li><b>Attitude:</b> blue sky over brown ground. The orange airplane is you; the horizon tilts with bank and drops as the nose rises. Pitch lines every 5°, bank marks at 10, 20, 30, 45 and 60°.</li>
+      <li><b>Altimeter:</b> the long hand reads hundreds, the short wide hand thousands, the thin hand with the triangle tens of thousands. The window shows the altimeter setting, fixed at 29.92.</li>
+      <li><b>Turn coordinator:</b> the airplane banks to show the rate of turn. Wings on the lower marks mean a standard rate of 3° per second, a full circle in two minutes. The ball shows coordination (the model always flies coordinated).</li>
+      <li><b>Heading indicator:</b> the card turns so your heading is under the line at the top. The orange bug is the autopilot's heading.</li>
+      <li><b>Vertical speed:</b> climb or descent in hundreds of feet per minute.</li>
+      <li><b>ADF:</b> a fixed card with 0 at the nose: the needle points at the NDB, so it shows the relative bearing. Magnetic bearing to the station = heading + relative bearing. With no signal the needle parks at 90°. On the glass cockpit the cyan BRG1 pointer on the HSI points at the NDB against the compass rose, and the box on the left gives the magnetic bearing. The T-6A panel shows it as the magenta pointer on its HSI, the head-up display as the circle on the heading tape.</li>
+      <li><b>VOR/ILS:</b> turn the OBS so the course is at the top. The needle shows which side the course is on: each dot is 2° for a VOR and ½° for a localizer. With a VOR the triangle says whether that course takes you <b>TO</b> or <b>FROM</b> the station, and the OFF flag shows out of range or right over it. With the ILS the horizontal needle is the glideslope (each dot 0.14°): needle below center means fly down. Flying away from the runway on a back course the needle reads backwards.</li>
+      <li><b>Glass cockpit:</b> the same information on one screen. The attitude fills the background with the yellow aircraft symbol in the middle; airspeed is the tape on the left (TAS below it), altitude on the right with vertical speed beside it, the selected altitude in cyan above and the altimeter setting below. Magenta bars on the tapes show where airspeed and altitude will be in 6 seconds. The HSI at the bottom combines the heading indicator and the nav indicator: cyan is the heading bug, the green arrow is the course with the deviation bar in its middle (2 dots each side, full scale), the small green triangle points TO or FROM, the magenta diamond is the ground track and the magenta arc on top is where the heading will be in 6 seconds. With the ILS the green diamond left of the altitude tape is the glideslope. The top bar shows the nav frequencies (green is the one feeding the HSI) and the autopilot modes, active in green and armed in white; the boxes beside the HSI show the wind and DME.</li>
+      <li><b>T-6A panel:</b> the layout of a military trainer. Airspeed is at the top left with the Mach window and the barber pole at 316 kt; the attitude indicator is in the top middle with a small arc HSI on its lower edge; the altimeter is at the top right with its hatched digital window, the MB and IN HG boxes below it; the vertical speed indicator and a TCAS display (static: there is no traffic) are below it. The full HSI is at the bottom middle: the green arrow is the course with the deviation bar in its middle (2 dots each side, full scale) and the TO or FROM triangle, the amber bug is the heading bug, and the magenta pointer and ADF box are the NDB bearing and distance. The nav source (VOR, TCN, LOC or DME) is green, and red when the signal is lost; with the ILS the glideslope scale appears beside it. DME distance, groundspeed and the time to the station are on the left of the HSI, the course and heading bug on the right.</li>
+      <li><b>Head-Up Display:</b> a generic HUD, the symbols drawn over a simulated view of the sky and ground. The heading tape is on top: the box above it is the heading, the bracket is the heading bug, the diamond the selected course, the dot the ground track, and the circle with a stem the ADF bearing to the NDB, with the turn rate scale below it. In the middle are the pitch ladder (the solid line is the horizon, dashed lines are below it), the bank scale, the fixed aircraft symbol and the flight path marker, the circle with wings, which shows where the aircraft is really going: it sits on the horizon when the climb is zero and slides sideways with drift in a crosswind. Airspeed is the tape on the left (amber marks the stall and never-exceed speeds), altitude the tape on the right with vertical speed beside it, and a hollow triangle on each tape is the autopilot's selected speed or altitude. The deviation dots at the bottom middle are the VOR, TACAN or localizer needle with the TO or FROM triangle, the dots to the right of the ladder are the glideslope. The corners show the nav radios, the autopilot modes, groundspeed, TAS, Mach, angle of attack, the wind, and the DME, radial, time to the station and ADF bearing.</li>
+      <li><b>Readout:</b> the lower right box lists the NAV1 frequency and TACAN channel with the station they hear (green drives the nav indicator), the course, the radial you are on, DME distance and station, the flags, the ADF station and bearing, heading and bug, ground track and groundspeed, and the wind.</li>
+    </ul>
+    <h3>Data</h3>
+    <ul>
+      <li><b>Offline:</b> once this page has loaded with a connection, it works without one, and your browser can install it as an app. Your panel, aircraft and settings choices are kept on this device.</li>
+      <li>Navaids and approaches: FAA NASR, cycle <span id="data-cycle"></span> (public domain, via the @squawk data packages; see <a href="../attribution.html">Credits and licenses</a>). No terrain: the ground is the home airport's elevation. <b>For training only, not for navigation.</b></li>
+    </ul>
+    <div class="actions"><button id="help-close" class="primary">Close</button></div>
+  </div>
+</div>
+
+<script src="phaser.min.js"></script>
+<script src="inst/navdata.js"></script>
+<script src="inst/aircraft.js"></script>
+<script src="inst/sim.js"></script>
+<script src="inst/navdb.js"></script>
+<script src="inst/map.js"></script>
+<script src="inst/vecfont.js"></script>
+<script src="inst/glass.js"></script>
+<script src="inst/t6a.js"></script>
+<script src="inst/hud.js"></script>
+<script src="inst/panel.js"></script>
+<script src="inst/controls.js"></script>
+<script src="inst/ui.js"></script>
+<script>  const q = new URLSearchParams(location.search);
+  let savedHome = null, savedAircraft = null;
+  try { savedAircraft = localStorage.getItem('fi-aircraft'); } catch (e) { }
+  try { savedHome = JSON.parse(localStorage.getItem('fi-home') || 'null'); } catch (e) { }
+  FI.setAircraft(q.get('ac') || savedAircraft);
+  FI.setHome(q.get('apt') || (savedHome && savedHome.apt) || 'KDAB', q.get('rwy') || (savedHome && !q.get('apt') ? savedHome.rwy : null));
+  document.getElementById('data-cycle').textContent = FI.dataCycle;
+  let scnIndex = Math.max(0, FI.SCENARIOS.findIndex(s => s.id === q.get('s')));
+  FI.loadScenario(FI.SCENARIOS[scnIndex]);
+  for (let t = (+q.get('t') || 0) * 4; t > 0; t--) FI.advance(250);
+  FI.startZoom = +q.get('z') || 0;
+  let savedPanel = null;
+  try { savedPanel = localStorage.getItem('fi-panel'); } catch (e) { }
+  FI.panelMode = FI.panelName(FI.panelFromHash(location.hash) || q.get('p') || savedPanel);
+  FI.ui.init();
+  document.getElementById('scn').value = String(scnIndex);
+  FI.game = new Phaser.Game({
+    type: Phaser.AUTO,
+    parent: 'game',
+    backgroundColor: '#0a0e13',
+    scale: { mode: Phaser.Scale.RESIZE, width: '100%', height: '100%' },
+    scene: [FI.MapScene, FI.PanelScene],
+  });
+  FI.ui.refresh(true);
+</script>
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('../sw.js').catch(function () { }); });</script>
+</body>
+</html>

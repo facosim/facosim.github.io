@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KLN 900 GPS Trainer | FACO</title>
+<meta name="description" content="Practice a Bendix/King KLN 900 or KLN 90B GPS in your browser: every page, flight plans, SIDs, STARs, approaches, VNAV and ten guided lessons with US data.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://facosim.com/learning/kln_trainer/index.html">
+<meta property="og:site_name" content="FACO">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KLN 900 GPS Trainer | FACO">
+<meta property="og:description" content="Practice a Bendix/King KLN 900 or KLN 90B GPS in your browser: every page, flight plans, SIDs, STARs, approaches, VNAV and ten guided lessons with US data.">
+<meta property="og:url" content="https://facosim.com/learning/kln_trainer/index.html">
+<meta property="og:image" content="https://facosim.com/img/icon_kln.jpg">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="1500">
+<meta property="og:image:alt" content="The KLN 900 Trainer showing the GPS unit above a practice HSI.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="KLN 900 GPS Trainer | FACO">
+<meta name="twitter:description" content="Practice a Bendix/King KLN 900 or KLN 90B GPS in your browser: every page, flight plans, SIDs, STARs, approaches, VNAV and ten guided lessons with US data.">
+<meta name="twitter:image" content="https://facosim.com/img/icon_kln.jpg">
+<meta name="twitter:image:alt" content="The KLN 900 Trainer showing the GPS unit above a practice HSI.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://facosim.com/#organization","name":"FACO Simulations, LLC","alternateName":"FACO","url":"https://facosim.com/","logo":{"@type":"ImageObject","url":"https://facosim.com/img/logo_solid.png","width":1103,"height":300},"email":"contact@facosim.com","slogan":"Creative ideas today for the pilots of tomorrow."},{"@type":"WebSite","@id":"https://facosim.com/#website","url":"https://facosim.com/","name":"FACO","alternateName":"FACO Simulations","inLanguage":"en-US","publisher":{"@id":"https://facosim.com/#organization"}},{"@type":"WebPage","@id":"https://facosim.com/learning/kln_trainer/index.html#webpage","url":"https://facosim.com/learning/kln_trainer/index.html","name":"KLN GPS Trainer","description":"Practice a Bendix/King KLN 900 or KLN 90B GPS in your browser: every page, flight plans, SIDs, STARs, approaches, VNAV and ten guided lessons with US data.","inLanguage":"en-US","isPartOf":{"@id":"https://facosim.com/#website"},"publisher":{"@id":"https://facosim.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://facosim.com/img/icon_kln.jpg"},"mainEntity":{"@id":"https://facosim.com/learning/kln_trainer/index.html#app"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://facosim.com/"},{"@type":"ListItem","position":2,"name":"Learning","item":"https://facosim.com/learning"},{"@type":"ListItem","position":3,"name":"KLN GPS Trainer","item":"https://facosim.com/learning/kln_trainer/index.html"}]},{"@type":"WebApplication","@id":"https://facosim.com/learning/kln_trainer/index.html#app","name":"KLN GPS Trainer","url":"https://facosim.com/learning/kln_trainer/index.html","description":"Practice a Bendix/King KLN 900 or KLN 90B GPS in your browser: every page, flight plans, SIDs, STARs, approaches, VNAV and ten guided lessons with US data.","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"en","image":"https://facosim.com/img/icon_kln.jpg","featureList":["KLN 900 and KLN 90B front panels","Every page group: NAV, FPL, APT, VOR, NDB, INT, SUP, CAL, SET, OTH and more","SIDs, STARs and approaches from the FAA CIFP","Practice aircraft with an HSI and remote annunciators","Ten guided lessons","Flight plan import and export"],"publisher":{"@id":"https://facosim.com/#organization"}}]}</script>
+<link rel="icon" type="image/png" href="../../img/favicon.png">
+<meta name="theme-color" content="#15171a">
+<style>
+  :root {
+    --bg: #15171a;
+    --panel: #1e2125;
+    --text: #d9dde2;
+    --quiet: #8b939c;
+    --accent: #5cff8a;
+    --line: #2c3036;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  header {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 18px 20px 6px;
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  header h1 { font-size: 18px; margin: 0; font-weight: 600; }
+  header .phase { color: var(--quiet); font-size: 13px; }
+  header label { margin-left: auto; color: var(--quiet); font-size: 13px; cursor: pointer; }
+  header label + label { margin-left: 12px; }
+  header select { background: #262a2f; color: var(--text); border: 1px solid #3a3f46; border-radius: 4px; padding: 1px 4px; }
+  main { max-width: 1140px; margin: 0 auto; padding: 0 20px 30px; }
+  #unit {
+    width: 100%;
+    padding: 18px;
+    box-sizing: border-box;
+    background: radial-gradient(ellipse at 50% 0%, #2a2e33 0%, #181a1d 70%);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  /* The canvas fills the box inside the padding (Phaser would size it to the padded box). */
+  #unit canvas { display: block; width: 100% !important; height: auto !important; margin: 0 !important; filter: drop-shadow(0 10px 18px rgba(0,0,0,0.6)); }
+  #hint {
+    min-height: 22px;
+    margin: 10px 2px 18px;
+    color: var(--quiet);
+  }
+  .help {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 620px) { .card.wide { grid-column: span 2; } }
+  .card h2 { font-size: 13px; margin: 0 0 8px; color: var(--text); font-weight: 600; letter-spacing: 0.02em; }
+  .card table { border-collapse: collapse; width: 100%; }
+  .card td { padding: 2px 0; vertical-align: top; color: var(--quiet); }
+  .card td:first-child { width: 92px; white-space: nowrap; }
+  kbd {
+    display: inline-block;
+    min-width: 20px;
+    padding: 0 5px;
+    border: 1px solid #3a3f46;
+    border-bottom-width: 2px;
+    border-radius: 4px;
+    background: #262a2f;
+    color: var(--text);
+    font: 12px/18px Consolas, monospace;
+    text-align: center;
+  }
+  .card p { margin: 0; color: var(--quiet); }
+  .card pre { margin: 6px 0; padding: 6px 8px; background: #15171a; border: 1px solid var(--line); border-radius: 4px; color: var(--text); font: 12px/1.4 Consolas, monospace; overflow-x: auto; }
+  #panel {
+    display: flex; gap: 18px; flex-wrap: wrap; align-items: center;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+    padding: 14px; margin-bottom: 18px;
+  }
+  #panel .hsi canvas { width: 220px; height: 220px; display: block; }
+  #panel .controls { flex: 1; min-width: 280px; display: flex; flex-direction: column; gap: 8px; }
+  #panel .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  #panel button, #panel input, #panel select {
+    background: #262a2f; color: var(--text); border: 1px solid #3a3f46; border-radius: 4px;
+    font: 13px "Segoe UI", system-ui, sans-serif; padding: 3px 8px;
+  }
+  #panel button { cursor: pointer; }
+  #panel input[type=number] { width: 80px; }
+  #panel .readout { font: 13px Consolas, monospace; color: var(--accent); }
+  .quiet { color: var(--quiet); }
+  #panel .md41 .ann { font: bold 12px Consolas, monospace; padding: 3px 6px; border: 1px solid #3a3f46; border-radius: 3px; color: #555; background: #15171a; }
+  #panel .md41 .ann.on { color: #1a1300; background: #ffb000; border-color: #ffb000; }
+  #panel .md41 #annARM.on, #panel .md41 #annACTV.on { background: #3dd17a; border-color: #3dd17a; color: #06160c; }
+  #lessons { margin: 16px 0; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+  #lessons h2 { margin: 0 0 8px; font-size: 15px; }
+  #lessons .lesson-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  #lessons .lesson-list button { background: #262a2f; color: inherit; border: 1px solid #3a3f46; border-radius: 4px; padding: 4px 10px; cursor: pointer; }
+  #lessons .lesson-list button.on { border-color: var(--accent); color: var(--accent); }
+  #lessons ol { margin: 6px 0; padding-left: 22px; line-height: 1.6; }
+  #lessons li.ok { color: #3dd17a; text-decoration: line-through; }
+  #lessons li.now { color: #fff; font-weight: 600; }
+  #lessons .lesson-done { color: #3dd17a; font-weight: 600; }
+  .filebtn { position: relative; overflow: hidden; display: inline-block; background: #262a2f; border: 1px solid #3a3f46; border-radius: 4px; padding: 3px 8px; cursor: pointer; }
+  .filebtn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+  #btn-home { display: inline-flex; align-items: center; height: 28px; padding: 0 10px; border: 1px solid #3a3f46;
+    border-radius: 6px; background: #262a2f; color: var(--text); text-decoration: none; font-size: 13px; align-self: center; }
+  #btn-home:hover { border-color: #5a616b; background: #2e3338; }
+</style>
+</head>
+<body>
+<noscript>
+<div style="max-width:640px;margin:16px auto;padding:14px 16px;background:#1e2125;color:#d9dde2;border:1px solid #2c3036;border-radius:8px">
+<strong>The KLN GPS Trainer needs JavaScript.</strong>
+<p style="margin:8px 0 0">It is a practice Bendix/King KLN 900 or KLN 90B GPS with every page, flight plans, approaches, VNAV and guided lessons. Turn on JavaScript in your browser to use it, or <a href="../../learning.html" style="color:#5cff8a">go back to FACO</a>.</p>
+</div>
+</noscript>
+<header>
+  <a id="btn-home" href="../../learning.html" title="Back to the FACO learning tools">&larr; Back to FACO</a>
+  <h1>KLN 900 Trainer</h1>
+  <span class="phase">A practice unit for the web browser: all pages, procedures, approaches, VNAV and lessons.</span>
+  <label>Model <select id="model"><option value="900">KLN 900</option><option value="90B">KLN 90B</option></select></label>
+</header>
+<main>
+  <div id="unit"></div>
+  <div id="hint">Hover over a control to see what it does.</div>
+
+  <section id="panel" aria-label="Practice aircraft"></section>
+  <section id="lessons" aria-label="Lessons"></section>
+
+  <div class="help">
+    <div class="card">
+      <h2>Mouse</h2>
+      <p>Knobs: click the left half to turn counter-clockwise, the right half to turn clockwise, or scroll over them. Click the inner part of a knob for the inner knob.</p>
+      <p style="margin-top:6px">Right-click the right inner knob to pull or push it (scan). Click the small knob top right for power, scroll it for brightness.</p>
+    </div>
+    <div class="card">
+      <h2>Left knobs and cursor</h2>
+      <table>
+        <tr><td><kbd>Q</kbd> <kbd>W</kbd></td><td>Outer knob CCW / CW</td></tr>
+        <tr><td><kbd>A</kbd> <kbd>S</kbd></td><td>Inner knob CCW / CW</td></tr>
+        <tr><td><kbd>Z</kbd></td><td>Left CRSR</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Right knobs and cursor</h2>
+      <table>
+        <tr><td><kbd>O</kbd> <kbd>P</kbd></td><td>Outer knob CCW / CW</td></tr>
+        <tr><td><kbd>K</kbd> <kbd>L</kbd></td><td>Inner knob CCW / CW</td></tr>
+        <tr><td><kbd>N</kbd></td><td>Pull / push inner knob (scan)</td></tr>
+        <tr><td><kbd>M</kbd></td><td>Right CRSR</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Buttons and power</h2>
+      <table>
+        <tr><td><kbd>1</kbd></td><td>MSG</td></tr>
+        <tr><td><kbd>2</kbd></td><td>ALT</td></tr>
+        <tr><td><kbd>3</kbd> <kbd>D</kbd></td><td>Direct-To</td></tr>
+        <tr><td><kbd>4</kbd> <kbd>Bksp</kbd></td><td>CLR</td></tr>
+        <tr><td><kbd>5</kbd> <kbd>Enter</kbd></td><td>ENT</td></tr>
+        <tr class="only900"><td><kbd>6</kbd></td><td>OBS (KLN 900)</td></tr>
+        <tr class="only900"><td><kbd>7</kbd></td><td>NRST (KLN 900)</td></tr>
+        <tr class="only900"><td><kbd>8</kbd></td><td>SAVE (KLN 900)</td></tr>
+        <tr><td><kbd>F8</kbd></td><td>Power on / off</td></tr>
+        <tr><td><kbd>PgUp</kbd> <kbd>PgDn</kbd></td><td>Brightness</td></tr>
+      </table>
+    </div>
+    <div class="card wide">
+      <h2>Flight plan files</h2>
+      <p>Export and Import under the unit use a small XML file:</p>
+      <pre>&lt;flightplan name="KDEN-KCOS"&gt;
+  &lt;waypoint ident="KDEN"/&gt;
+  &lt;waypoint ident="FQF" type="VOR"/&gt;
+  &lt;waypoint ident="HOME" lat="39.7" lon="-104.9"/&gt;
+  &lt;waypoint ident="KCOS"/&gt;
+&lt;/flightplan&gt;</pre>
+      <p>type (APT, VOR, NDB, INT, SUP), lat and lon are optional for waypoints in the database. A waypoint with lat and lon that is not in the database becomes a user waypoint.</p>
+    </div>
+  </div>
+</main>
+
+<script src="../../brief/phaser.min.js"></script>
+<script src="src/core/geo.js"></script>
+<script src="src/core/magvar.js"></script>
+<script src="src/core/msa.js"></script>
+<script src="src/core/navdb.js"></script>
+<script src="src/core/storage.js"></script>
+<!-- Nav data: written by tools/build-kln-navdb.js at the site root. -->
+<script src="data/navdb_us.js"></script>
+<script src="src/core/procs.js"></script>
+<script src="data/navdb_us_proc.js"></script>
+<script src="src/ui/font5x7.js"></script>
+<script src="src/ui/screen.js"></script>
+<script src="src/ui/bezel.js"></script>
+<script src="src/ui/input.js"></script>
+<script src="src/app/format.js"></script>
+<script src="src/app/sim.js"></script>
+<script src="src/app/fpl.js"></script>
+<script src="src/app/nav.js"></script>
+<script src="src/app/pages/common.js"></script>
+<script src="src/app/pages/wpt.js"></script>
+<script src="src/app/pages/procpages.js"></script>
+<script src="src/app/pages/navpages.js"></script>
+<script src="src/app/pages/fplpages.js"></script>
+<script src="src/app/pages/map.js"></script>
+<script src="src/app/pages/tripcal.js"></script>
+<script src="src/app/pages/setother.js"></script>
+<script src="src/app/unit.js"></script>
+<script src="src/ui/panel.js"></script>
+<script src="src/ui/lessons.js"></script>
+<script src="src/scenes/UnitScene.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
